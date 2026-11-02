@@ -225,7 +225,7 @@ a { color: inherit; }
 /* ============================================================
    4. 히어로
    ============================================================ */
-.hero { padding: 2.2rem 0 1rem; }
+.hero { padding-top: 2.2rem; padding-bottom: 1rem; } /* 좌우 여백은 .wrap(1.4rem)을 따른다 */
 .eyebrow {
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
