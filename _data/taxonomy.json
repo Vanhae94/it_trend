@@ -142,19 +142,21 @@
       "클로드 코드"
     ],
     "coding-agent": [
-      "코딩 에이전트",
-      "coding agent",
       "code agent",
-      "codex"
+      "codex",
+      "coding agent",
+      "코덱스",
+      "코딩 에이전트"
     ],
     "ai-agent": [
-      "에이전트",
+      "AI에이전트",
       "agent",
       "agents",
       "ai agent",
-      "멀티에이전트",
+      "multi agent",
       "multi-agent",
-      "multi agent"
+      "멀티에이전트",
+      "에이전트"
     ],
     "mcp": [
       "model context protocol",
@@ -566,7 +568,8 @@
       "추론강도"
     ],
     "cursor": [
-      "cursor"
+      "cursor",
+      "커서"
     ],
     "midjourney": [
       "midjourney",
@@ -625,6 +628,29 @@
     "job-posting": [
       "채용 공고",
       "채용공고"
+    ],
+    "startup-founding": [
+      "2인창업",
+      "AI창업",
+      "공동창업",
+      "스타트업",
+      "창업"
+    ],
+    "kubernetes": [
+      "k8s",
+      "쿠버네티스"
+    ],
+    "gateway-api": [
+      "GatewayAPI",
+      "게이트웨이API"
+    ],
+    "sandbox-runtime": [
+      "샌드박스 런타임",
+      "샌드박스런타임"
+    ],
+    "ai-workload": [
+      "AI 워크로드",
+      "AI워크로드"
     ]
   }
 }
