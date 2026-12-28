@@ -149,12 +149,15 @@
       "코딩 에이전트"
     ],
     "ai-agent": [
+      "AI비서",
       "AI에이전트",
+      "AI에이전트비교",
       "agent",
       "agents",
       "ai agent",
       "multi agent",
       "multi-agent",
+      "개인비서AI",
       "멀티에이전트",
       "에이전트"
     ],
@@ -664,6 +667,12 @@
     "ai-video": [
       "AI영상제작",
       "영상생성"
+    ],
+    "programming-language": [
+      "Rust",
+      "개발언어",
+      "러스트",
+      "프로그래밍언어"
     ]
   }
 }
