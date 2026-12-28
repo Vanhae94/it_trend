@@ -428,6 +428,13 @@ a { color: inherit; }
   border-color: color-mix(in srgb, var(--aurora) 40%, transparent);
   font-weight: 700;
 }
+/* 보충 트랙(인기 목록 밖) 표시 — 인기 글이 아니므로 강조색 대신 점선 테두리 */
+.badge--fill { color: var(--text); border-style: dashed; border-color: var(--text-faint); }
+.fill-note {
+  margin: .6rem 0 0; padding-top: 1.1rem; border-top: 1px dashed var(--border-2);
+  font-size: var(--fs-sm); color: var(--text-dim);
+}
+.fill-note b { color: var(--text); margin-right: .4rem; }
 /* 2트랙 중 '재조명' 트랙 표시 — 연속 인기(앰버)와 한눈에 구분되도록 로즈 계열 */
 .badge--revisit {
   color: var(--rose);
@@ -775,3 +782,99 @@ a { color: inherit; }
 .ac-list { margin: 0; padding-left: 1.15rem; }
 .ac-list li { font-size: var(--fs-sm); color: var(--text-dim); line-height: 1.62; margin: .32rem 0; }
 .ac-sec .terms { display: flex; flex-direction: column; gap: .4rem; }
+
+/* ============================================================
+   11. 연도 탭 (마스터 인덱스)
+   ============================================================ */
+.year-tabs { display: flex; gap: .3rem; border-bottom: 1px solid var(--border); }
+.year-tab {
+  display: inline-flex; align-items: baseline; gap: .5rem;
+  min-height: 44px; padding: .55rem 1.1rem .6rem;
+  font-family: var(--font-display); font-weight: 600; font-size: 1.25rem;
+  color: var(--text-dim); text-decoration: none;
+  border-bottom: 3px solid transparent; margin-bottom: -1px;
+  transition: color .15s, border-color .15s;
+}
+.year-tab small { font-family: var(--font-mono); font-size: var(--fs-xs); font-weight: 400; color: var(--text-faint); }
+.year-tab:hover { color: var(--text); }
+.year-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--aurora); }
+.year-tab:focus-visible { outline: 2px solid var(--aurora); outline-offset: 2px; border-radius: 6px; }
+.year-panel { scroll-margin-top: 6.5rem; }  /* 링크로 들어와도 탭이 화면에 남게 */
+.year-panel[hidden] { display: none; }
+.hero__stats.year-stats { border-top: 0; padding-top: 0; margin-top: 1.6rem; }
+
+.annual-card {
+  display: block; margin-top: 1.8rem; text-decoration: none; color: inherit;
+  background: var(--panel); border: 1px solid var(--border-2); border-left: 3px solid var(--aurora);
+  border-radius: var(--radius); padding: 1.4rem 1.6rem 1.2rem; box-shadow: var(--shadow);
+  transition: border-color .2s, box-shadow .2s;
+}
+.annual-card:hover { border-color: var(--aurora); box-shadow: var(--shadow-lg); }
+.annual-card__eyebrow { font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--aurora); }
+.annual-card__title { display: block; font-family: var(--font-display); font-size: var(--fs-h2); line-height: 1.4; margin: .3rem 0 .6rem; }
+.glossary { margin: 2.2rem 0 0; font-size: var(--fs-sm); color: var(--text-dim); }
+.glossary summary { cursor: pointer; color: var(--aurora); }
+.glossary dl { margin: .7rem 0 0; display: grid; gap: .35rem; }
+.glossary dl > div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .6rem; }
+.glossary dt { color: var(--text); }
+.glossary dd { margin: 0; }
+.annual-card p { margin: 0 0 .7rem; color: var(--text-dim); font-size: var(--fs-sm); }
+.annual-card ul { margin: 0 0 .8rem; padding-left: 1.1rem; color: var(--text-dim); font-size: var(--fs-sm); }
+.annual-card li { margin: .2rem 0; }
+.annual-card__go { color: var(--aurora); font-size: var(--fs-sm); font-weight: 700; }
+
+/* ============================================================
+   12. 연간 종합 페이지
+   ============================================================ */
+.year-notes .insight__note { margin-bottom: 1.9rem; }
+.year-notes .insight__note:last-child { margin-bottom: 0; }
+.year-notes .insight__note h3 { font-size: 1.12rem; margin-bottom: .5rem; }
+.year-notes .insight__note h3 .tag { flex: none; }
+.year-notes .insight__note p { max-width: 70ch; font-size: 1rem; line-height: 1.75; }
+.year-guide { margin: 1.6rem 0 0; max-width: 72ch; font-size: var(--fs-sm); color: var(--text-dim); }
+.year-notes .insight__note p + p { margin-top: .7rem; }
+.ref { color: var(--aurora); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+.fig { margin: 0 0 2.4rem; }
+.fig:last-child { margin-bottom: 0; }
+.fig figcaption { font-weight: 600; margin-bottom: 1rem; }
+.fig figcaption small { display: block; font-weight: 400; font-size: var(--fs-xs); color: var(--text-faint); }
+/* 세로 막대: 달마다 하나. 높이는 월 이름과 값 글자 자리(3rem)를 뺀 칸 높이에 비율을 곱한다 */
+.cols {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; height: 190px; padding-top: 1.3rem;
+  background: linear-gradient(var(--border), var(--border)) 0 calc(100% - 1.5rem) / 100% 1px no-repeat;
+}
+.col { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; cursor: default; outline: none; }
+.col i { display: block; width: min(24px, 70%); background: var(--aurora); border-radius: 4px 4px 0 0; flex: none; height: calc((100% - 3rem) * var(--v)); transition: filter .15s; }
+.col:hover i, .col:focus-visible i { filter: brightness(1.18); }
+.col__v { font-size: var(--fs-xs); color: var(--text); line-height: 1.5; white-space: nowrap; }
+.col__m { flex: none; height: 1.5rem; line-height: 1.6rem; font-size: var(--fs-xs); color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.col::after {
+  content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 4px); transform: translateX(-50%);
+  background: var(--ink); color: var(--text); border: 1px solid var(--border-2); border-radius: 8px;
+  padding: .3rem .6rem; font-size: var(--fs-xs); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .12s; z-index: 3;
+}
+.col:nth-child(-n+3)::after { left: 0; transform: none; }
+.col:nth-child(n+10)::after { left: auto; right: 0; transform: none; }
+.col:hover::after, .col:focus-visible::after { opacity: 1; }
+.fig__table { margin-top: .8rem; font-size: var(--fs-sm); color: var(--text-dim); }
+.fig__table summary { cursor: pointer; color: var(--aurora); font-size: var(--fs-xs); }
+.fig__table table { border-collapse: collapse; margin-top: .5rem; font-variant-numeric: tabular-nums; }
+.fig__table th, .fig__table td { padding: .2rem .8rem .2rem 0; text-align: right; font-weight: 400; }
+.fig__table thead th { color: var(--text-faint); font-size: var(--fs-xs); }
+
+.heat-wrap { overflow-x: auto; }
+.heat { border-collapse: separate; border-spacing: 2px; width: 100%; font-variant-numeric: tabular-nums; font-size: var(--fs-xs); }
+.heat th { font-weight: 400; color: var(--text-faint); text-align: center; padding: .2rem .1rem; }
+.heat tbody th, .heat thead th:first-child { text-align: left; padding-right: .5rem; white-space: nowrap; }
+.heat tbody th { color: var(--text); position: sticky; left: 0; background: var(--panel); }
+.heat td { text-align: center; padding: .42rem .1rem; min-width: 1.65rem; color: var(--text); border-radius: 4px; background: color-mix(in srgb, var(--aurora) var(--v, 0%), transparent); }
+.heat td.heat__sum { color: var(--text-dim); background: none; }
+
+.reads { list-style: none; margin: 0; padding: 0; }
+.reads li { display: grid; grid-template-columns: 4.2rem 1fr; gap: .6rem; padding: .6rem 0; border-top: 1px solid var(--border); font-size: var(--fs-sm); color: var(--text-dim); }
+.reads li:first-child { border-top: 0; padding-top: 0; }
+.reads__m { font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--text-faint); padding-top: .2rem; }
+.reads small { display: block; font-size: var(--fs-xs); color: var(--text-faint); }
+.reads .ref { color: var(--text); text-decoration-color: var(--border-2); }
+.reads .ref:hover { color: var(--aurora); }

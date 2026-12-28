@@ -4,7 +4,8 @@
 render.py — 분석 JSON → 예쁜 HTML 리포트 (템플릿 주입)
 
 주차별 weeks/*.json(Claude가 분석 채움) + index.json(정량 롤업)을 읽어
-report.html / monthly.html / master_index.html / article_card.html 템플릿에 주입한다.
+report.html / monthly.html / yearly.html / master_index.html / article_card.html 템플릿에 주입한다.
+마스터 인덱스는 연도 탭으로 나뉘고, _data/years/<연도>.json 이 있으면 <연도>/index.html(연간 종합)도 만든다.
 조건부 렌더(빈 링크·미분석 생략), 순수 CSS/SVG 시각화, 인덱스 멱등 재생성.
 
 사용:
@@ -106,6 +107,20 @@ def first_sentence(text):
     return t[:140].strip()
 
 
+def selected_articles(week):
+    """이번 주 카드로 고른 글: 인기 풀에서 고른 글 다음에 보충 글(인기 목록 밖)."""
+    return [a for a in (week.get("articles") or []) + (week.get("fill_articles") or []) if a.get("selected")]
+
+
+def is_fill(article):
+    return article.get("track") == "fill"
+
+
+def year_of(week):
+    """연도 탭·연간 종합의 연도 — 월 폴더(그 주 월요일)의 연도를 따른다."""
+    return (week.get("month_folder") or week.get("week_id") or "")[:4]
+
+
 def paper_tags(paper):
     cls = paper.get("classify") or {}
     if cls.get("topic_tags"):
@@ -114,7 +129,7 @@ def paper_tags(paper):
 
 
 # ----------------------------- 카드 -----------------------------
-def build_card(article, idx, cat_labels, streak=1, revisit=0):
+def build_card(article, idx, cat_labels, streak=1, revisit=0, fill_stats=None):
     raw = article.get("raw", {})
     an = article.get("analysis") or {}
     learn = article.get("learning") or {}
@@ -141,6 +156,8 @@ def build_card(article, idx, cat_labels, streak=1, revisit=0):
     if revisit and revisit >= 1:
         # 2트랙 중 '재조명' 트랙: 이전 주차에 이미 분석한 글을 다른 각도로 다시 다룸
         badges.insert(0, f'<span class="badge badge--revisit">🔎 재조명 {revisit + 1}회차</span>')
+    if is_fill(article):
+        badges.insert(0, '<span class="badge badge--fill">➕ 인기 목록 밖</span>')
     badges_html = "".join(badges)
 
     chips = paper_tags(article)[:6]
@@ -157,8 +174,11 @@ def build_card(article, idx, cat_labels, streak=1, revisit=0):
     meta_bits = []
     if cls.get("article_type"):
         meta_bits.append(f'<span class="ac-tag">{esc(cls["article_type"])}</span>')
-    if interest.get("popular_rank"):
-        meta_bits.append(f'<span>인기 {interest["popular_rank"]}위</span>')
+    if is_fill(article):
+        fs = fill_stats or {}
+        meta_bits.append(f'<span>최근 {fs.get("days", 28)}일 게재 {fs.get("published", "")}건 중 조회수 {article.get("recent_rank")}위</span>')
+    elif interest.get("popular_rank"):
+        meta_bits.append(f'<span>최근 인기 글 중 조회수 {interest["popular_rank"]}위</span>')
     if an.get("reader"):
         meta_bits.append(f'<span>{esc(an["reader"])}</span>')
     if pub:
@@ -295,7 +315,7 @@ def build_insight(week, index_data):
         notes.append('<div class="insight__note"><p style="color:var(--text-faint)">동향 분석이 아직 작성되지 않았습니다.</p></div>')
 
     # 우: 이번 주 키워드 빈도 + 조회수 추이
-    articles = [a for a in (week.get("articles") or []) if a.get("selected")]
+    articles = selected_articles(week)
     tag_counts = {}
     for a in articles:
         for t in set(paper_tags(a)):
@@ -327,10 +347,9 @@ def render_week(root, week_id, taxonomy, index_data):
         print(f"ERROR: {week_id}.json 없음", file=sys.stderr)
         sys.exit(1)
     cat_labels = cat_label_map(taxonomy)
-    all_articles = week.get("articles") or []
-    articles = [a for a in all_articles if a.get("selected") and a.get("analysis")]
-    if not articles:
-        articles = [a for a in all_articles if a.get("selected")]  # 분석 전 미리보기 폴백
+    chosen = selected_articles(week)
+    articles = [a for a in chosen if a.get("analysis")] or chosen  # 분석 전이면 미리보기로 폴백
+    n_fill = sum(1 for a in articles if is_fill(a))
     ws = week.get("week_summary") or {}
 
     # 연속 등장(streak): 실제 ISO 주차가 이어지는 경우만 연속으로 센다.
@@ -352,15 +371,22 @@ def render_week(root, week_id, taxonomy, index_data):
     def revisit_for(pid):
         return len([w for w in analyzed_weeks.get(pid, []) if w < week_id])
 
-    cards = "\n".join(
-        build_card(a, i + 1, cat_labels, streak_for(a.get("id")), revisit_for(a.get("id")))
-        for i, a in enumerate(articles)
-    )
+    # 보충 글은 이번 주 인기 풀에 없으므로 연속 인기를 세지 않는다
+    parts = []
+    for i, a in enumerate(articles):
+        if is_fill(a) and (i == 0 or not is_fill(articles[i - 1])):
+            parts.append("<p class=\"fill-note\"><b>인기 목록 밖에서 고른 글</b> 이번 주에는 새로 다룰 인기 글이 모자라, "
+                         f"최근 {(week.get('fill_stats') or {}).get('days', 28)}일 안에 게재된 글 가운데 "
+                         "요즘IT의 '인기' 표시는 없지만 많이 읽힌 글을 더했습니다. 아래 글이 여기에 해당합니다.</p>")
+        parts.append(build_card(a, i + 1, cat_labels, 1 if is_fill(a) else streak_for(a.get("id")),
+                                revisit_for(a.get("id")), week.get("fill_stats")))
+    cards = "\n".join(parts)
 
     pool = week.get("pool_stats") or {}
     share_pct = round((pool.get("pool_ai_share") or 0) * 100)
     distinct_tags = len({t for a in articles for t in paper_tags(a)})
     stats = (stat_block(len(articles), "선정 글")
+             + (stat_block(n_fill, "인기 목록 밖") if n_fill else "")
              + stat_block(f"{share_pct}%", "인기 중 AI")
              + stat_block(distinct_tags, "키워드"))
 
@@ -372,9 +398,11 @@ def render_week(root, week_id, taxonomy, index_data):
         "TITLE": f"{week_id} 요즘IT 위클리 리포트",
         "ASSETS": "../_assets",
         "ROOT": "..",
+        "YEAR": esc(year_of(week)),
         "MONTH_LABEL": esc(week.get("month_folder", "")),
         "EYEBROW": esc(f'{week_id} · {week.get("date_range_ko","")}'),
-        "HERO_TITLE": f'이번 주 가장 주목받은 <em>요즘IT 인기 소식 {len(articles)}선</em>',
+        "HERO_TITLE": (f"이번 주에 골라 읽은 <em>요즘IT 소식 {len(articles)}선</em>" if n_fill
+                       else f"이번 주 가장 주목받은 <em>요즘IT 인기 소식 {len(articles)}선</em>"),
         "LEDE": lede,
         "STATS": stats,
         "COUNT": str(len(articles)),
@@ -395,7 +423,8 @@ def render_week(root, week_id, taxonomy, index_data):
 
 # ----------------------------- 주차 카드 -----------------------------
 def week_card(week, href):
-    articles = [a for a in (week.get("articles") or []) if a.get("selected")]
+    articles = selected_articles(week)
+    n_fill = sum(1 for a in articles if is_fill(a))
     ws = week.get("week_summary") or {}
     total_views = sum(int(a.get("raw", {}).get("view_count") or 0) for a in articles)
     tag_counts = {}
@@ -409,14 +438,14 @@ def week_card(week, href):
         f'<a class="week-card" href="{esc(href)}" data-tags="{esc(" ".join(top)).lower()}">'
         f'<span class="week-card__wk">{esc(week.get("week_id"))} · {esc(week.get("date_range_ko",""))}</span>'
         f'<div class="week-card__title">{esc(title)}</div>'
-        f'<div class="week-card__meta"><span>📄 {len(articles)}건</span><span>👁 {short(total_views)}</span></div>'
+        f'<div class="week-card__meta"><span>📄 {len(articles)}건{f" (인기 목록 밖 {n_fill}건)" if n_fill else ""}</span><span>👁 {short(total_views)}</span></div>'
         f'<div class="chip-row">{chips}</div>'
         '</a>'
     )
 
 
 # ----------------------------- 인덱스 재생성 -----------------------------
-def render_indexes(root, taxonomy, index_data):
+def render_indexes(root, taxonomy, index_data, annual=None):
     weeks = load_all_weeks(root)
     by_month = {}
     for w in weeks:
@@ -426,19 +455,21 @@ def render_indexes(root, taxonomy, index_data):
     for month, mweeks in by_month.items():
         mweeks_sorted = sorted(mweeks, key=lambda w: w.get("week_id", ""), reverse=True)
         cards = "\n".join(week_card(w, f'{w.get("week_id")}_주간리포트.html') for w in mweeks_sorted)
-        m_articles = sum(len([a for a in (w.get("articles") or []) if a.get("selected")]) for w in mweeks)
-        m_views = sum(int(a.get("raw", {}).get("view_count") or 0)
-                      for w in mweeks for a in (w.get("articles") or []) if a.get("selected"))
+        m_articles = sum(len(selected_articles(w)) for w in mweeks)
+        m_fill = sum(1 for w in mweeks for a in selected_articles(w) if is_fill(a))
+        m_views = sum(int(a.get("raw", {}).get("view_count") or 0) for w in mweeks for a in selected_articles(w))
         stats = stat_block(len(mweeks), "주차") + stat_block(m_articles, "글") + stat_block(short(m_views), "총 조회수")
         y, mm = month.split(".") if "." in month else (month, "")
-        synthesis = build_monthly_synthesis(root, month, mweeks, index_data)
+        synthesis = build_monthly_synthesis(root, month, mweeks, annual or {})
         out = fill(load_tpl("monthly.html"), {
             "TITLE": f"{month} 월간 요즘IT 위클리",
             "ASSETS": "../_assets",
             "ROOT": "..",
+            "YEAR": esc(month[:4]),
             "EYEBROW": esc(f"{month} · 월간 관측 일지"),
-            "HERO_TITLE": f"{esc(y)}년 {esc(mm)}월 <em>요즘IT 인기 소식 흐름</em>",
-            "LEDE": f"이 달 {len(mweeks)}개 주차, 총 {m_articles}건의 요즘IT 인기 소식을 정리했습니다.",
+            "HERO_TITLE": f"{esc(y)}년 {esc(mm)}월 <em>요즘IT {'' if m_fill else '인기 '}소식 흐름</em>",
+            "LEDE": (f"이 달 {len(mweeks)}개 주차에 고른 요즘IT 글 {m_articles}건을 정리했습니다. 이 가운데 {m_fill}건은 인기 목록 밖에서 골랐습니다."
+                     if m_fill else f"이 달 {len(mweeks)}개 주차, 총 {m_articles}건의 요즘IT 인기 소식을 정리했습니다."),
             "STATS": stats,
             "SYNTHESIS": synthesis,
             "WEEK_CARDS": cards,
@@ -450,37 +481,9 @@ def render_indexes(root, taxonomy, index_data):
             f.write(out)
         print(f"WROTE {os.path.join(mdir, 'index.html')}")
 
-    # 마스터 인덱스
-    total_articles = sum(len([a for a in (w.get("articles") or []) if a.get("selected")]) for w in weeks)
-    distinct_kw = len((index_data or {}).get("keyword_freq") or {})
-    stats = stat_block(len(weeks), "주차") + stat_block(total_articles, "글") + stat_block(distinct_kw or "—", "누적 키워드")
-
-    # 누적 상위 키워드 패널
-    top_kw_html = ""
-    kf = (index_data or {}).get("keyword_freq") or {}
-    if kf:
-        counts = {t: r["count"] for t, r in kf.items()}
-        bar = build_kwbar(counts, title="누적 상위 키워드")
-        top_kw_html = f'<section class="section"><h2 class="section-title"><span class="ix">★</span> 누적 트렌드 신호</h2><div class="insight"><aside class="kwbar">{bar}</aside></div></section>'
-
-    # 월별 섹션
-    sections = []
-    for month in sorted(by_month, reverse=True):
-        mweeks_sorted = sorted(by_month[month], key=lambda w: w.get("week_id", ""), reverse=True)
-        cards = "\n".join(week_card(w, f'{month}/{w.get("week_id")}_주간리포트.html') for w in mweeks_sorted)
-        sections.append(
-            f'<div class="month-band"><h2>{esc(month)}</h2><div class="rule"></div>'
-            f'<a href="{esc(month)}/index.html">월간 상세 →</a></div>'
-            f'<div class="card-grid">{cards}</div>'
-        )
-    if not sections:
-        sections.append('<div class="empty-state"><div class="big">아직 리포트가 없습니다</div>'
-                        '<p>스킬을 실행해 첫 주간 리포트를 생성하세요.</p></div>')
-
+    # 마스터 인덱스 — 연도 탭
     out = fill(load_tpl("master_index.html"), {
-        "STATS": stats,
-        "TOP_KEYWORDS": top_kw_html,
-        "MONTH_SECTIONS": "\n".join(sections),
+        "YEAR_TABS": build_year_tabs(by_month, index_data, annual or {}),
         "GENERATED": now_str(),
     })
     with open(os.path.join(root, "index.html"), "w", encoding="utf-8") as f:
@@ -488,21 +491,222 @@ def render_indexes(root, taxonomy, index_data):
     print(f"WROTE {os.path.join(root, 'index.html')}")
 
 
-def build_monthly_synthesis(root, month, mweeks, index_data):
+def first_monday(year):
+    d = datetime.date(int(year), 1, 1)
+    return d + datetime.timedelta(days=(7 - d.weekday()) % 7)
+
+
+def build_year_tabs(by_month, index_data, annual, today=None):
+    """연도별 탭과 내용. 리포트가 있는 가장 최근 연도를 먼저 열고, 새해가 일주일 안이면 빈 탭도 미리 둔다."""
+    with_data = sorted({m[:4] for m in by_month})
+    upcoming = str(((today or datetime.date.today()) + datetime.timedelta(days=7)).year)
+    years = sorted(set(with_data) | {upcoming})
+    current = with_data[-1] if with_data else upcoming
+    yearly = (index_data or {}).get("by_year") or {}
+    tabs, panels = [], []
+    for y in years:
+        on = y == current
+        rec = yearly.get(y) or {}
+        n_weeks = len(rec.get("weeks") or [])
+        off = "" if on else ' tabindex="-1"'
+        tabs.append(
+            f'<a class="year-tab" id="tab-{y}" role="tab" href="#year-{y}" aria-controls="year-{y}" '
+            f'aria-selected="{"true" if on else "false"}"{off}>'
+            f'{y}<small>{f"리포트 {n_weeks}편" if n_weeks else "시작 전"}</small></a>')
+        body = build_year_panel(y, by_month, rec, annual.get(y)) if y in with_data else build_empty_year(y)
+        panels.append(f'<div class="year-panel" id="year-{y}" role="tabpanel" aria-labelledby="tab-{y}"{"" if on else " hidden"}>{body}</div>')
+    return ('<noscript><style>.year-panel[hidden]{display:block!important}</style></noscript>'
+            f'<div class="year-tabs" role="tablist" aria-label="연도 선택">{"".join(tabs)}</div>{"".join(panels)}')
+
+
+def build_empty_year(year):
+    d = first_monday(year)
+    return ('<div class="empty-state" style="margin-top:2rem"><div class="big">' + f'{year}년 리포트는 아직 없습니다</div>'
+            f'<p>{year}년의 첫 주는 {d.month}월 {d.day}일(월)에 시작합니다. 그 주 리포트부터 이 탭에 쌓입니다.</p></div>')
+
+
+GLOSSARY = """<details class="glossary"><summary>주간 카드에 나오는 말</summary><dl>
+<div><dt>네 자리 숫자</dt><dd>요즘IT 글 번호</dd></div>
+<div><dt>재조명</dt><dd>이미 다룬 글을 새 각도로 다시 다루는 것</dd></div>
+<div><dt>소진</dt><dd>더 쓸 내용이 없어 다시 다루지 않기로 한 것</dd></div>
+<div><dt>2트랙</dt><dd>새 글과 재조명 글을 함께 고르는 방식</dd></div>
+<div><dt>보충</dt><dd>인기 목록의 글로 네 건이 차지 않을 때 목록 밖에서 더 고르는 것</dd></div>
+<div><dt>축</dt><dd>기획·개발·AI 같은 글의 대표 분야</dd></div>
+<div><dt>부상</dt><dd>최근 여섯 번의 리포트 안에서 서로 다른 글로 두 주 이상 나온 키워드</dd></div>
+<div><dt>상한 대비</dt><dd>고른 글의 조회수 합을 그 주 인기 상위 다섯 건의 합으로 나눈 비율</dd></div>
+</dl></details>"""
+
+
+def build_year_panel(year, by_month, rec, annual):
+    kf = rec.get("keyword_freq") or {}
+    out = ['<div class="hero__stats year-stats">'
+           + stat_block(len(rec.get("weeks") or []), "주간 리포트")
+           + stat_block(rec.get("selected", 0), "다룬 글(중복 포함)")
+           + stat_block(len(kf) or "—", "키워드") + '</div>']
+    if annual:
+        titles = "".join(f"<li>{esc(b.get('title'))}</li>" for b in (annual.get("synthesis") or []))
+        out.append(f'<a class="annual-card" href="{year}/index.html"><span class="annual-card__eyebrow">{year} 연간 종합</span>'
+                   f'<b class="annual-card__title">{esc(annual.get("title_ko") or annual.get("headline_ko"))}</b>'
+                   f'<p>주간 리포트에서 다룬 글만이 아니라, {year}년 요즘IT에 게재된 글 {annual["n_articles"]}건을 모두 모아 살펴본 결과입니다.</p>'
+                   f'<ul>{titles}</ul><span class="annual-card__go">연간 종합 읽기 →</span></a>')
+    if kf:
+        bar = build_kwbar({t: r["count"] for t, r in kf.items()}, title=f"{year}년 상위 키워드")
+        out.append(f'<section class="section"><h2 class="section-title"><span class="ix">★</span> {year}년 누적 트렌드 신호</h2>'
+                   f'<div class="insight"><aside class="kwbar">{bar}</aside></div></section>')
+    out.append(GLOSSARY)
+    for month in sorted((m for m in by_month if m[:4] == year), reverse=True):
+        weeks = sorted(by_month[month], key=lambda w: w.get("week_id", ""), reverse=True)
+        cards = "\n".join(week_card(w, f'{month}/{w.get("week_id")}_주간리포트.html') for w in weeks)
+        out.append(f'<div class="month-band"><h2>{esc(month)}</h2><div class="rule"></div>'
+                   f'<a href="{esc(month)}/index.html">월간 상세 →</a></div><div class="card-grid">{cards}</div>')
+    return "\n".join(out)
+
+
+# ----------------------------- 연간 종합 -----------------------------
+TAGS = {"persist": ("tag--persist", "지속"), "emerging": ("tag--emerging", "부상"), "cooling": ("tag--cooling", "식어감")}
+
+
+def tag_badge(tag):
+    cls, txt = TAGS.get(tag, ("", ""))
+    return f'<span class="tag {cls}">{txt}</span>' if txt else ""
+
+
+def article_link(aid, by_id, text=None):
+    a = by_id.get(str(aid)) or {}
+    return (f'<a class="ref" href="https://yozm.wishket.com/magazine/detail/{esc(aid)}" target="_blank" rel="noopener"'
+            f' title="{esc(a.get("title"))}">{esc(text or aid)}</a>')
+
+
+def linkify(text, by_id):
+    """본문 속 [링크를 걸 말|3613]과 [3613]을 원문 링크로 바꾼다. 말이 없으면 '원문'으로 적는다."""
+    return re.sub(r"\[(?:([^\[\]|]+)\|)?(\d{4})\]",
+                  lambda m: article_link(m.group(2), by_id, html.unescape(m.group(1) or "원문")), esc(text))
+
+
+def theme_rows(themes, articles):
+    """주제별 월별 게재 건수. 규칙은 해시태그+제목에 정규식 하나를 모든 달에 똑같이 적용한다."""
+    rows = []
+    for th in themes:
+        rx = re.compile(th["pattern"], re.I)
+        hit = [a for a in articles if any(rx.search(t) for t in a["hashtags"] + [a["title"]])]
+        months = [sum(1 for a in hit if a["date"][5:7] == f"{m:02d}") for m in range(1, 13)]
+        rows.append({"label": th["label"], "months": months, "total": len(hit), "popular": sum(1 for a in hit if a["popular"])})
+    return rows
+
+
+def build_ai_columns(articles):
+    """달마다 AI 분류가 붙은 글의 비율 — 막대 하나가 한 달."""
+    cols, trs = [], []
+    data = []
+    for m in range(1, 13):
+        month = [a for a in articles if a["date"][5:7] == f"{m:02d}"]
+        ai = sum(1 for a in month if "ai" in a["cats"])
+        if month:
+            data.append((m, len(month), ai, sum(1 for a in month if a["popular"]), round(ai / len(month) * 100)))
+    top = max(d[4] for d in data)
+    labeled = {data[0][0], next(d[0] for d in data if d[4] == top)}
+    for m, n, ai, pop, pct in data:
+        tip = f"{m}월 — {pct}% (게재 {n}건 중 AI {ai}건)"
+        cols.append(f'<div class="col" tabindex="0" data-tip="{esc(tip)}" aria-label="{esc(tip)}">'
+                    f'<span class="col__v">{f"{pct}%" if m in labeled else ""}</span>'
+                    f'<i style="--v:{pct / 100}"></i><span class="col__m">{m}</span></div>')
+        trs.append(f"<tr><th>{m}월</th><td>{n}</td><td>{ai}</td><td>{pct}%</td><td>{pop}</td></tr>")
+    return ('<figure class="fig"><figcaption>달마다 AI로 분류된 글의 비율<small>가로축은 게재 월, 세로축은 0~100%</small></figcaption>'
+            f'<div class="cols">{"".join(cols)}</div>'
+            '<details class="fig__table"><summary>표로 보기</summary><table><thead><tr><th>월</th><th>게재</th><th>AI</th><th>비율</th><th>인기 표시</th></tr></thead>'
+            f'<tbody>{"".join(trs)}</tbody></table></details></figure>')
+
+
+def build_theme_table(rows):
+    vmax = max(max(r["months"]) for r in rows) or 1
+    head = "".join(f"<th>{m}</th>" for m in range(1, 13))
+    body = "".join(
+        f'<tr><th scope="row">{esc(r["label"])}</th>'
+        + "".join(f'<td style="--v:{round(v / vmax * 42)}%">{v or "·"}</td>' for v in r["months"])
+        + f'<td class="heat__sum">{r["total"]}</td><td class="heat__sum">{r["popular"]}</td></tr>'
+        for r in rows)
+    return ('<figure class="fig"><figcaption>주제별 게재 건수<small>해시태그나 제목에 그 주제 이름이 든 글을 달마다 센 수. 색이 짙을수록 많고, 한 글이 여러 주제에 들어갈 수 있다. \'인기\'는 그 가운데 인기 표시를 받은 글 수</small></figcaption>'
+            f'<div class="heat-wrap"><table class="heat"><thead><tr><th>주제 \\ 월</th>{head}<th>합</th><th>인기</th></tr></thead><tbody>{body}</tbody></table></div></figure>')
+
+
+def build_top_reads(articles, notes=None, per_month=1):
+    """달마다 가장 많이 읽힌 글(조회수는 누적이라 달끼리 견주지 않는다). notes는 글 번호별 덧붙임(예: 브랜디드 콘텐츠)."""
+    items = []
+    by_id = {a["id"]: a for a in articles}
+    for m in range(1, 13):
+        month = sorted((a for a in articles if a["date"][5:7] == f"{m:02d}"), key=lambda a: -a["view"])[:per_month]
+        items += [f'<li><span class="reads__m">{m}월</span><div>{article_link(a["id"], by_id, a["title"])}'
+                  f'<small>{esc(a["author"])} · 👁 {short(a["view"])}{" · " + linkify(notes[a["id"]], by_id) if a["id"] in (notes or {}) else ""}</small></div></li>' for a in month]
+    return f'<ol class="reads">{"".join(items)}</ol>'
+
+
+def render_years(root, weeks):
+    """_data/years/<연도>.json(서술) + <연도>.articles.json(그해 전체 게재 목록) → <연도>/index.html"""
+    done = {}
+    for path in sorted(glob.glob(os.path.join(root, "_data", "years", "[0-9][0-9][0-9][0-9].json"))):
+        data = load_json(path)
+        year = data["year"]
+        snap = load_json(os.path.join(root, "_data", "years", f"{year}.articles.json"))
+        arts = snap["articles"]
+        by_id = {a["id"]: a for a in arts}
+        paras = lambda t: "".join(f"<p>{linkify(p, by_id)}</p>" for p in (t or "").split("\n") if p.strip())
+        notes = "".join(f'<div class="insight__note"><h3>{esc(b["title"])} {tag_badge(b.get("tag"))}</h3>{paras(b["body"])}</div>'
+                        for b in data["synthesis"])
+        timeline = "".join(f'<li><span class="reads__m">{esc(t["when"])}</span><div>{linkify(t["text"], by_id)}</div></li>'
+                           for t in data.get("timeline") or [])
+        bullets = lambda key: "".join(f"<li>{linkify(x, by_id)}</li>" for x in data.get(key) or [])
+        takeaways, questions = bullets("takeaways"), bullets("questions")
+        yw = [w for w in weeks if year_of(w) == year]
+        cards = {a["id"] for w in yw for a in selected_articles(w)}
+        months = sorted({w["month_folder"] for w in yw})
+        month_links = "".join(f'<a class="btn" href="../{m}/index.html">{esc(m)}</a>' for m in months)
+        section = lambda ix, title, body: f'<section class="section"><h2 class="section-title"><span class="ix">{ix}</span> {title}</h2>{body}</section>'
+        out = fill(load_tpl("yearly.html"), {
+            "TITLE": f"{year} 연간 종합 — 요즘IT 위클리",
+            "ASSETS": "../_assets", "ROOT": "..", "YEAR": year,
+            "EYEBROW": f"{year} · 연간 종합",
+            "HERO_TITLE": esc(data["title_ko"]),
+            "LEDE": linkify(data["headline_ko"], by_id),
+            "STATS": stat_block(len(arts), "올해 게재된 글") + stat_block(sum(1 for a in arts if a["popular"]), "인기 표시를 받은 글")
+                     + stat_block(len(yw), "주간 리포트") + stat_block(len(cards), "리포트에서 다룬 글"),
+            "BODY": "\n".join([
+                f'<p class="year-guide">{linkify(data["guide_ko"], by_id)}</p>' if data.get("guide_ko") else "",
+                section("∑", "올해의 흐름", f'<div class="insight year-notes">{notes}</div>'),
+                section("✓", "올해 글에서 가져갈 것", f'<div class="insight"><ul class="ac-list">{takeaways}</ul></div>') if takeaways else "",
+                section("▤", "숫자로 보는 " + year, f'<div class="insight">{build_ai_columns(arts)}{build_theme_table(theme_rows(data["themes"], arts))}</div>'),
+                section("①", "달마다 가장 많이 읽힌 글", f'<div class="insight">{build_top_reads(arts, data.get("reads_notes"))}</div>'),
+                section("↦", "올해의 사건", f'<div class="insight"><ol class="reads">{timeline}</ol></div>') if timeline else "",
+                section("?", "내년에 이어서 볼 질문", f'<div class="insight"><ul class="ac-list">{questions}</ul></div>') if questions else "",
+                f'<div class="caveat"><span>⚠️</span><p>{linkify(data["caveats_ko"], by_id)}</p></div>',
+                section("＃", "월간 페이지", f'<div class="link-group">{month_links}</div>'),
+            ]),
+            "GENERATED": now_str(),
+        })
+        os.makedirs(os.path.join(root, year), exist_ok=True)
+        out_path = os.path.join(root, year, "index.html")
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(out)
+        print(f"WROTE {out_path}")
+        done[year] = dict(data, n_articles=len(arts))
+    return done
+
+
+def build_monthly_synthesis(root, month, mweeks, annual, today=None):
     """_data/months/{month}.json 이 있으면 월간 종합 섹션을 임베드. 없으면 안내."""
     data = load_json(os.path.join(root, "_data", "months", f"{month}.json"))
+    if not data and month < (today or datetime.date.today()).strftime("%Y.%m"):      # 이미 지난 달
+        year = month[:4]
+        more = (f' 한 해의 흐름은 <a class="ref" href="../{year}/index.html">{year} 연간 종합</a>에서 볼 수 있습니다.'
+                if year in annual else "")
+        return f'<div class="caveat"><span>🗓️</span><p>이 달은 월간 종합을 따로 쓰지 않았습니다.{more}</p></div>'
     if not data:
         return ('<div class="caveat"><span>🗓️</span><p>월간 종합 트렌드는 <b>월말</b>에 생성됩니다. '
                 '현재는 주차별 리포트를 누적 중입니다.</p></div>')
     notes = []
     for blk in (data.get("synthesis") or []):
-        tagcls = {"persist": "tag--persist", "emerging": "tag--emerging", "cooling": "tag--cooling"}.get(blk.get("tag"), "tag--persist")
-        tagtxt = {"persist": "지속", "emerging": "부상", "cooling": "식어감"}.get(blk.get("tag"), "")
-        tag_html = f'<span class="tag {tagcls}">{tagtxt}</span>' if tagtxt else ""
-        notes.append(f'<div class="insight__note"><h3>{esc(blk.get("title"))} {tag_html}</h3><p>{esc(blk.get("body"))}</p></div>')
+        notes.append(f'<div class="insight__note"><h3>{esc(blk.get("title"))} {tag_badge(blk.get("tag"))}</h3><p>{esc(blk.get("body"))}</p></div>')
     # 월간 추이 (이 달 주차별 조회수)
-    pts = [(w.get("week_id"), sum(int(a.get("raw", {}).get("view_count") or 0)
-                                   for a in (w.get("articles") or []) if a.get("selected")))
+    pts = [(w.get("week_id"), sum(int(a.get("raw", {}).get("view_count") or 0) for a in selected_articles(w)))
            for w in sorted(mweeks, key=lambda x: x.get("week_id", ""))]
     spark = build_sparkline(pts, label="이 달 주차별 선정 카드 조회수 합")
     headline = data.get("headline_ko") or "이 달의 요즘IT 위클리"
@@ -528,7 +732,8 @@ def main():
 
     if args.week:
         render_week(root, args.week, taxonomy, index_data)
-    render_indexes(root, taxonomy, index_data)
+    years = render_years(root, load_all_weeks(root))
+    render_indexes(root, taxonomy, index_data, years)
     print("STATUS=ok")
 
 

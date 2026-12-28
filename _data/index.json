@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:29:56+09:00",
+  "generated_at": "2026-12-28T14:12:34+09:00",
   "weeks_covered": [
     "2026-W27",
     "2026-W28",
@@ -75,7 +75,8 @@
       "2026-W41": 1,
       "2026-W42": 1,
       "2026-W45": 1,
-      "2026-W51": 1
+      "2026-W51": 1,
+      "2026-W53": 1
     },
     "develop": {
       "2026-W32": 1,
@@ -142,7 +143,8 @@
       "2026-W48": 1,
       "2026-W49": 1,
       "2026-W51": 1,
-      "2026-W52": 1
+      "2026-W52": 1,
+      "2026-W53": 1
     },
     "startup": {
       "2026-W35": 1,
@@ -164,8 +166,8 @@
   },
   "keyword_freq": {
     "claude-code": {
-      "count": 55,
-      "unique_articles": 40,
+      "count": 56,
+      "unique_articles": 41,
       "weeks": [
         "2026-W27",
         "2026-W28",
@@ -189,7 +191,8 @@
         "2026-W48",
         "2026-W49",
         "2026-W51",
-        "2026-W52"
+        "2026-W52",
+        "2026-W53"
       ],
       "first_seen": "2026-W27"
     },
@@ -231,8 +234,8 @@
       "first_seen": "2026-W27"
     },
     "prompt": {
-      "count": 15,
-      "unique_articles": 9,
+      "count": 16,
+      "unique_articles": 10,
       "weeks": [
         "2026-W27",
         "2026-W28",
@@ -245,7 +248,8 @@
         "2026-W40",
         "2026-W41",
         "2026-W42",
-        "2026-W47"
+        "2026-W47",
+        "2026-W53"
       ],
       "first_seen": "2026-W27"
     },
@@ -268,8 +272,8 @@
       "first_seen": "2026-W27"
     },
     "ai-agent": {
-      "count": 40,
-      "unique_articles": 33,
+      "count": 41,
+      "unique_articles": 34,
       "weeks": [
         "2026-W27",
         "2026-W28",
@@ -651,10 +655,11 @@
       "first_seen": "2026-W34"
     },
     "ai-slop": {
-      "count": 1,
-      "unique_articles": 1,
+      "count": 2,
+      "unique_articles": 2,
       "weeks": [
-        "2026-W34"
+        "2026-W34",
+        "2026-W53"
       ],
       "first_seen": "2026-W34"
     },
@@ -673,10 +678,11 @@
       "first_seen": "2026-W34"
     },
     "obsidian": {
-      "count": 1,
-      "unique_articles": 1,
+      "count": 2,
+      "unique_articles": 2,
       "weeks": [
-        "2026-W35"
+        "2026-W35",
+        "2026-W53"
       ],
       "first_seen": "2026-W35"
     },
@@ -844,12 +850,13 @@
       "first_seen": "2026-W40"
     },
     "non-developer": {
-      "count": 3,
-      "unique_articles": 3,
+      "count": 4,
+      "unique_articles": 4,
       "weeks": [
         "2026-W40",
         "2026-W47",
-        "2026-W49"
+        "2026-W49",
+        "2026-W53"
       ],
       "first_seen": "2026-W40"
     },
@@ -1255,6 +1262,22 @@
       "first_seen": "2026-W52"
     },
     "programming-language": {
+      "count": 1,
+      "unique_articles": 1,
+      "weeks": [
+        "2026-W53"
+      ],
+      "first_seen": "2026-W53"
+    },
+    "knowledge-management": {
+      "count": 1,
+      "unique_articles": 1,
+      "weeks": [
+        "2026-W53"
+      ],
+      "first_seen": "2026-W53"
+    },
+    "ai-writing": {
       "count": 1,
       "unique_articles": 1,
       "weeks": [
@@ -2165,6 +2188,12 @@
     ],
     "4081": [
       "2026-W53"
+    ],
+    "4088": [
+      "2026-W53"
+    ],
+    "4084": [
+      "2026-W53"
     ]
   },
   "view_timeseries": {
@@ -2191,7 +2220,7 @@
     "2026-W49": 18981,
     "2026-W51": 43315,
     "2026-W52": 24398,
-    "2026-W53": 21155
+    "2026-W53": 31548
   },
   "ai_share_timeseries": {
     "2026-W27": 0.9,
@@ -2224,6 +2253,7 @@
       "month_folder": "2026.06",
       "date_range_ko": "2026-06-29 ~ 2026-07-05",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 116995,
       "top_tags": [
@@ -2240,6 +2270,7 @@
       "month_folder": "2026.07",
       "date_range_ko": "2026-07-06 ~ 07-12",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 107185,
       "top_tags": [
@@ -2256,6 +2287,7 @@
       "month_folder": "2026.07",
       "date_range_ko": "2026-07-13 ~ 07-19",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 99705,
       "top_tags": [
@@ -2272,6 +2304,7 @@
       "month_folder": "2026.07",
       "date_range_ko": "2026-07-20 ~ 07-26",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 100729,
       "top_tags": [
@@ -2288,6 +2321,7 @@
       "month_folder": "2026.07",
       "date_range_ko": "2026-07-27 ~ 2026-08-02",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 100400,
       "top_tags": [
@@ -2304,6 +2338,7 @@
       "month_folder": "2026.08",
       "date_range_ko": "2026-08-03 ~ 08-09",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 67452,
       "top_tags": [
@@ -2320,6 +2355,7 @@
       "month_folder": "2026.08",
       "date_range_ko": "2026-08-10 ~ 08-16",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 59089,
       "top_tags": [
@@ -2336,6 +2372,7 @@
       "month_folder": "2026.08",
       "date_range_ko": "2026-08-17 ~ 08-23",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 76227,
       "top_tags": [
@@ -2352,6 +2389,7 @@
       "month_folder": "2026.08",
       "date_range_ko": "2026-08-24 ~ 08-30",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 78246,
       "top_tags": [
@@ -2368,6 +2406,7 @@
       "month_folder": "2026.08",
       "date_range_ko": "2026-08-31 ~ 2026-09-06",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 1.0,
       "total_views": 94188,
       "top_tags": [
@@ -2384,6 +2423,7 @@
       "month_folder": "2026.09",
       "date_range_ko": "2026-09-14 ~ 09-20",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 1.0,
       "total_views": 72955,
       "top_tags": [
@@ -2400,6 +2440,7 @@
       "month_folder": "2026.09",
       "date_range_ko": "2026-09-28 ~ 2026-10-04",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 1.0,
       "total_views": 80946,
       "top_tags": [
@@ -2416,6 +2457,7 @@
       "month_folder": "2026.10",
       "date_range_ko": "2026-10-05 ~ 10-11",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 1.0,
       "total_views": 49631,
       "top_tags": [
@@ -2432,6 +2474,7 @@
       "month_folder": "2026.10",
       "date_range_ko": "2026-10-12 ~ 10-18",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 43883,
       "top_tags": [
@@ -2448,6 +2491,7 @@
       "month_folder": "2026.10",
       "date_range_ko": "2026-10-19 ~ 10-25",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 60031,
       "top_tags": [
@@ -2464,6 +2508,7 @@
       "month_folder": "2026.10",
       "date_range_ko": "2026-10-26 ~ 2026-11-01",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 31846,
       "top_tags": [
@@ -2480,6 +2525,7 @@
       "month_folder": "2026.11",
       "date_range_ko": "2026-11-02 ~ 11-08",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 38080,
       "top_tags": [
@@ -2496,6 +2542,7 @@
       "month_folder": "2026.11",
       "date_range_ko": "2026-11-09 ~ 11-15",
       "selected_count": 4,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 29931,
       "top_tags": [
@@ -2512,6 +2559,7 @@
       "month_folder": "2026.11",
       "date_range_ko": "2026-11-16 ~ 11-22",
       "selected_count": 3,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 23780,
       "top_tags": [
@@ -2528,6 +2576,7 @@
       "month_folder": "2026.11",
       "date_range_ko": "2026-11-23 ~ 11-29",
       "selected_count": 4,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 26016,
       "top_tags": [
@@ -2544,6 +2593,7 @@
       "month_folder": "2026.11",
       "date_range_ko": "2026-11-30 ~ 2026-12-06",
       "selected_count": 3,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 18981,
       "top_tags": [
@@ -2560,6 +2610,7 @@
       "month_folder": "2026.12",
       "date_range_ko": "2026-12-14 ~ 12-20",
       "selected_count": 5,
+      "fill_count": 0,
       "pool_ai_share": 0.9,
       "total_views": 43315,
       "top_tags": [
@@ -2576,6 +2627,7 @@
       "month_folder": "2026.12",
       "date_range_ko": "2026-12-21 ~ 12-27",
       "selected_count": 4,
+      "fill_count": 0,
       "pool_ai_share": 0.95,
       "total_views": 24398,
       "top_tags": [
@@ -2591,21 +2643,514 @@
     "2026-W53": {
       "month_folder": "2026.12",
       "date_range_ko": "2026-12-28 ~ 2027-01-03",
-      "selected_count": 2,
+      "selected_count": 4,
+      "fill_count": 2,
       "pool_ai_share": 0.95,
-      "total_views": 21155,
+      "total_views": 31548,
       "top_tags": [
         "ai-agent",
-        "coding-agent",
-        "programming-language",
-        "quality-gate"
+        "ai-slop",
+        "ai-writing",
+        "claude-code",
+        "coding-agent"
       ],
-      "headline_ko": "새로 든 글이 두 건뿐이고 재조명할 글도 없어 관측 이래 가장 적은 2건을 골랐다. 4101은 한국에 열린 AI 에이전트 여섯 개를, 4081은 사람이 다 읽지 않는 코드를 컴파일러에 먼저 읽히는 개발을 다룬다. 두 글 모두 클로드 코드 해시태그가 없어 23개 관측 주 내내 붙던 claude-code가 처음 비었는데, 인기 풀에는 여덟 건이 남아 있는 선별 결과다",
+      "headline_ko": "새로 다룰 인기 글이 두 건뿐이라, 최근 4주 안에 게재된 글 가운데 인기 표시는 없지만 많이 읽힌 두 건을 더해 네 건을 골랐다. 네 글은 결제 앞에서 멈추는 에이전트, 경고를 에러로 바꾼 컴파일러 검사, 내 말투를 지키는 규칙 문서, 비개발자가 만든 LLM 위키를 다룬다. AI에 맡긴 일에서 사람이 어디에 남는지를 저마다 다르게 보여 준다",
       "analyzed": true
     }
   },
+  "by_year": {
+    "2026": {
+      "weeks": [
+        "2026-W27",
+        "2026-W28",
+        "2026-W29",
+        "2026-W30",
+        "2026-W31",
+        "2026-W32",
+        "2026-W33",
+        "2026-W34",
+        "2026-W35",
+        "2026-W36",
+        "2026-W38",
+        "2026-W40",
+        "2026-W41",
+        "2026-W42",
+        "2026-W43",
+        "2026-W44",
+        "2026-W45",
+        "2026-W46",
+        "2026-W47",
+        "2026-W48",
+        "2026-W49",
+        "2026-W51",
+        "2026-W52",
+        "2026-W53"
+      ],
+      "selected": 112,
+      "unique_articles": 85,
+      "total_views": 1475557,
+      "keyword_freq": {
+        "claude-code": {
+          "count": 56,
+          "unique_articles": 41
+        },
+        "coding-agent": {
+          "count": 31,
+          "unique_articles": 22
+        },
+        "llm": {
+          "count": 6,
+          "unique_articles": 3
+        },
+        "prompt": {
+          "count": 16,
+          "unique_articles": 10
+        },
+        "open-source-llm": {
+          "count": 14,
+          "unique_articles": 9
+        },
+        "ai-agent": {
+          "count": 41,
+          "unique_articles": 34
+        },
+        "productivity": {
+          "count": 10,
+          "unique_articles": 6
+        },
+        "vibe-coding": {
+          "count": 18,
+          "unique_articles": 16
+        },
+        "security": {
+          "count": 5,
+          "unique_articles": 5
+        },
+        "workflow-automation": {
+          "count": 11,
+          "unique_articles": 9
+        },
+        "ax": {
+          "count": 7,
+          "unique_articles": 6
+        },
+        "mvp": {
+          "count": 4,
+          "unique_articles": 3
+        },
+        "mcp": {
+          "count": 9,
+          "unique_articles": 8
+        },
+        "ci-cd": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "ai-regulation": {
+          "count": 4,
+          "unique_articles": 3
+        },
+        "export-control": {
+          "count": 3,
+          "unique_articles": 2
+        },
+        "sovereign-ai": {
+          "count": 3,
+          "unique_articles": 2
+        },
+        "jailbreak": {
+          "count": 2,
+          "unique_articles": 1
+        },
+        "autonomous-agent": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "glue-work": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "burnout": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "slack-time": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "utilization": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "incident-response": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "context-engineering": {
+          "count": 3,
+          "unique_articles": 3
+        },
+        "model-selection": {
+          "count": 3,
+          "unique_articles": 2
+        },
+        "problem-definition": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "frontier-model": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "hand-coding": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "agentic-coding": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "cognitive-debt": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "deskilling": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "no-code": {
+          "count": 3,
+          "unique_articles": 2
+        },
+        "gemini": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "pmf": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "product-management": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "career-transition": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "junior-developer": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "harness-engineering": {
+          "count": 7,
+          "unique_articles": 7
+        },
+        "loop-engineering": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "design-system": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-slop": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "ai-skill": {
+          "count": 9,
+          "unique_articles": 7
+        },
+        "obsidian": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "personal-tool": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-memory": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "cold-start": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "local-ai": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "agents-md": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "math": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "algorithm": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "developer-role": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "fundamentals": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "korean-output": {
+          "count": 2,
+          "unique_articles": 1
+        },
+        "benchmark": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "problem-solving": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-coding": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "backend-engineer": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "fullstack-engineer": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "worktree": {
+          "count": 3,
+          "unique_articles": 3
+        },
+        "orchestration": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "remote-access": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "output-style": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "non-developer": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "permission-settings": {
+          "count": 2,
+          "unique_articles": 1
+        },
+        "folder-structure": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "token-cost": {
+          "count": 3,
+          "unique_articles": 3
+        },
+        "data-masking": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "prompt-template": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ontology": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "semantic-layer": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "quota-management": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "quality-gate": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "free-ai": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "live-service": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "accountability": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "presentation-design": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "solo-developer": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "monetization": {
+          "count": 4,
+          "unique_articles": 4
+        },
+        "guardrail": {
+          "count": 3,
+          "unique_articles": 3
+        },
+        "ai-subscription": {
+          "count": 5,
+          "unique_articles": 4
+        },
+        "generative-ai": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "agi": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-app-ranking": {
+          "count": 2,
+          "unique_articles": 1
+        },
+        "grok-bot": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "reverse-engineering": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "mentoring": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "dev-pipeline": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "prompt-cache": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "reasoning-effort": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "rag": {
+          "count": 2,
+          "unique_articles": 1
+        },
+        "cursor": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "midjourney": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "sql": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "webassembly": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "learning-service": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "multimodal": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "hooks": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "requirements-traceability": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "test-automation": {
+          "count": 3,
+          "unique_articles": 3
+        },
+        "agentic-retrieval": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "stack-overflow": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "fde": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "job-posting": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "startup-founding": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "kubernetes": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "gateway-api": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "sandbox-runtime": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-workload": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-video": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "code-review": {
+          "count": 2,
+          "unique_articles": 2
+        },
+        "programming-language": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "knowledge-management": {
+          "count": 1,
+          "unique_articles": 1
+        },
+        "ai-writing": {
+          "count": 1,
+          "unique_articles": 1
+        }
+      }
+    }
+  },
   "totals": {
-    "selected": 110,
+    "selected": 112,
     "weeks": 24
   }
 }

@@ -107,6 +107,22 @@
         }
       }
     },
+    "fill_stats": {
+      "type": "object",
+      "description": "보충 후보를 찾은 범위와 분모(W53부터).",
+      "properties": {
+        "since": { "type": "string" },
+        "days": { "type": "integer" },
+        "published": { "type": "integer", "description": "기간 안 전체 게재 건수" },
+        "popular_flagged": { "type": "integer" },
+        "collected_at": { "type": "string" }
+      }
+    },
+    "fill_articles": {
+      "type": "array",
+      "description": "보충 후보(인기 목록 밖). articles와 같은 모양이되 rank는 null이고 track='fill', recent_rank(최근 게재분 전체에서의 조회수 순위)가 있다. 인기 풀 통계에는 넣지 않는다.",
+      "items": { "type": "object", "required": ["id", "title", "url", "track", "recent_rank", "raw", "links"] }
+    },
     "week_summary": {
       "type": ["object", "null"],
       "properties": {

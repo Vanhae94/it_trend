@@ -134,6 +134,11 @@ def coverage(body, card):
     return len(sents), rated, miss
 
 
+def rank_text(a):
+    """보충 글은 인기 풀 순위가 없으므로 최근 게재분 안에서의 순위를 쓴다."""
+    return f"인기 목록 밖(최근 게재분 {a.get('recent_rank')}위)" if a.get("track") == "fill" else f"{a.get('rank')}위"
+
+
 def delta_text(now, prev, gap):
     if prev is None:
         return "Δ신규"
@@ -163,7 +168,7 @@ def main():
     if not cur:
         print(f"ERROR: {wk}.json 이 없습니다 — fetch_trends.py를 먼저 돌리세요.")
         sys.exit(1)
-    A = {a["id"]: a for a in cur.get("articles", [])}
+    A = {a["id"]: a for a in (cur.get("fill_articles") or []) + cur.get("articles", [])}
     sel = split_ids(args.sel)
     pick = split_ids(args.pick) or sel
     missing = [i for i in dict.fromkeys(sel + pick) if i not in A]
@@ -178,7 +183,8 @@ def main():
 
     prev_id = previous_observed_week(root, wk)
     prv = load_json(os.path.join(root, "_data", "weeks", f"{prev_id}.json"), {}) if prev_id else {}
-    P = {a["id"]: a for a in (prv or {}).get("articles", [])}
+    P = {a["id"]: a for a in (prv or {}).get("articles", [])}          # 첫 등장·이탈은 인기 풀끼리만 비교
+    PV = {a["id"]: a for a in ((prv or {}).get("fill_articles") or []) + (prv or {}).get("articles", [])}   # 증가분은 보충 후보까지
     gap = (iso_monday(wk) - iso_monday(prev_id)).days // 7 if prev_id else None
     if gap and gap > 1:
         print(f"⚠ 직전 관측 주차는 {prev_id}({gap}주 전) — 증가분은 {gap}주 누적치입니다")
@@ -189,7 +195,7 @@ def main():
         body = clean(r.get("body"))
         with open(os.path.join(args.out, f"w{n}_{aid}.txt"), "w", encoding="utf-8") as f:
             f.write(f"ID: {aid}\n제목: {a.get('title')}\nURL: {a.get('url')}\n저자: {a.get('author')}\n발행: {a.get('published_at')}\n"
-                    f"순위: {a.get('rank')}위 / 조회수 {int(r.get('view_count') or 0):,}\n요즘IT 원본 카테고리 flags: {a.get('category_flags')}\n"
+                    f"순위: {rank_text(a)} / 조회수 {int(r.get('view_count') or 0):,}\n요즘IT 원본 카테고리 flags: {a.get('category_flags')}\n"
                     f"hash_tags: {r.get('keywords')}\n\n[요약]\n{clean(r.get('summary'))}\n\n[본문]\n{body}\n")
         print(f"본문 {aid}: {len(body)}자, 발행 {(a.get('published_at') or '')[:10]}, 저자 {a.get('author')}")
 
@@ -220,22 +226,23 @@ def main():
     t5 = sum(views(x) for x in top5)
     unan = [x for x in cur["articles"] if x["id"] not in cards]
     u_sum = sum(views(x) for x in unan)
-    new_sum = sum(views(A[i]) for i in pick if i not in cards)
+    fill_sum = sum(views(A[i]) for i in pick if A[i].get("track") == "fill")
+    new_sum = sum(views(A[i]) for i in pick if i not in cards) - fill_sum
     rev_sum = sum(views(A[i]) for i in pick if i in cards)
-    p_sum = new_sum + rev_sum
+    p_sum = new_sum + rev_sum + fill_sum
     print(f"\n상위5 합 {t5:,} {[(x['id'], x['rank'], views(x)) for x in top5]} · 그중 기분석 {[x['id'] for x in top5 if x['id'] in cards]}")
     print(f"미분석 {[(x['id'], x['rank'], views(x)) for x in unan]} 합 {u_sum:,}")
     label = "선정 합" if args.pick else "선정 합(--pick 없음 → --sel 전체)"
-    line = f"{label} {p_sum:,}(신규 {new_sum:,} + 재조명 {rev_sum:,})"
+    line = f"{label} {p_sum:,}(신규 {new_sum:,} + 재조명 {rev_sum:,}{f' + 보충 {fill_sum:,}' if fill_sum else ''})"
     if t5:
         line += f" · 1위 비중 {views(top5[0]) / t5 * 100:.1f}% · 상위5 대비 {p_sum / t5 * 100:.1f}%"
     if u_sum:
         line += f" · 신규 = 미분석 후보 합 대비 {new_sum / u_sum * 100:.1f}%"
     print(line)
     for i in sel:
-        a = A[i]; pv = ((P.get(i) or {}).get("raw") or {}).get("view_count")
+        a = A[i]; pv = ((PV.get(i) or {}).get("raw") or {}).get("view_count")
         hist = [cw for cw, _ in cards.get(i, [])]
-        print(f"  {i} {a['rank']}위 {views(a):,} {delta_text(views(a), pv, gap)}{' · 분석 ' + '·'.join(hist) if hist else ''}")
+        print(f"  {i} {rank_text(a)} {views(a):,} {delta_text(views(a), pv, gap)}{' · 분석 ' + '·'.join(hist) if hist else ''}")
     if prv:
         print(f"{prev_id}→{wk} 이탈:", [(p["id"], p["rank"], p["title"][:26]) for p in prv["articles"] if p["id"] not in A])
         print(f"{wk} 첫 등장:", [(a["id"], a["rank"], a["title"][:26]) for a in cur["articles"] if a["id"] not in P])

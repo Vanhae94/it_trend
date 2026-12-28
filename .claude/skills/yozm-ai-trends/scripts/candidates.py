@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-candidates.py — 2트랙 선별 보조 (신규 / 재조명 후보 분류)
+candidates.py — 선별 보조 (신규 / 재조명 / 보충 후보 분류)
 
-요즘IT 인기 목록은 롤링이라 상위권 글이 여러 주 눌러앉는다. 매주 '아직 안 다룬 글'만
-좇으면 선정작이 계속 하위권으로 내려가므로, 주간 리포트는 두 트랙으로 고른다.
+요즘IT 인기 목록은 '인기 표시가 붙은 글 가운데 최신 20건'이라 같은 글이 여러 주 남고,
+새로 드는 글은 주 3건꼴이다. 그래서 주간 리포트는 세 트랙으로 고른다.
 
   · 신규(4건)   — 한 번도 분석하지 않은 글 중 상위
   · 재조명(1건) — 이미 분석했지만 인기 풀에 계속 살아남은 글을 다른 각도로 다시
                  (W34~W41은 3+2였다. 재조명 글이 모두 2회차에 소진돼 W42부터 4+1)
+  · 보충        — 위 둘로 4장이 안 될 때만, 최근 4주 게재분 중 인기 표시 없이 많이 읽힌 글로 4장까지
+                 (W53부터. fetch_trends.py가 fill_articles에 따로 담아 둔다)
 
 이 스크립트는 판단하지 않고 후보만 정리해 보여준다(선별은 Claude가 한다).
 
@@ -18,6 +20,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 
 try:
@@ -78,12 +81,26 @@ def streak_of(pid, week_id, weeks_covered, article_weeks):
     return s
 
 
+OPERATOR_RE = re.compile(r"^(요즘IT|요즘 세미나|위시켓)")
+
+
+def notices(article):
+    """제외·표기 여부를 사람이 판단해야 하는 글에 붙이는 표시(운영사 필자는 이름으로만 거르므로 전부는 아니다)."""
+    out = []
+    if "브랜디드" in ((article.get("raw") or {}).get("body") or ""):
+        out.append("⚠브랜디드(제외)")
+    if OPERATOR_RE.match(article.get("author") or ""):
+        out.append("⚠운영사 필자")
+    return out
+
+
 def main():
-    ap = argparse.ArgumentParser(description="2트랙(신규/재조명) 선별 후보 정리")
+    ap = argparse.ArgumentParser(description="선별 후보 정리(신규/재조명/보충)")
     ap.add_argument("--root", required=True)
     ap.add_argument("--week", default="auto")
     ap.add_argument("--fresh", type=int, default=4, help="신규 트랙 목표 건수")
     ap.add_argument("--revisit", type=int, default=1, help="재조명 트랙 목표 건수")
+    ap.add_argument("--min-cards", type=int, default=4, help="신규+재조명이 이보다 적으면 보충 트랙으로 채운다")
     args = ap.parse_args()
 
     week_id = iso_week_id(datetime.date.today()) if args.week == "auto" else args.week
@@ -104,7 +121,7 @@ def main():
         prev = load_json(os.path.join(root, "_data", "weeks", f"{prev_week}.json"))
         if prev:
             prev_views = {a.get("id"): (a.get("raw") or {}).get("view_count") or 0
-                          for a in (prev.get("articles") or [])}
+                          for a in (prev.get("fill_articles") or []) + (prev.get("articles") or [])}
     analyzed = idx.get("analyzed_weeks") or {}
     # 재조명 소진 목록: 새 재료가 없다고 판정한 글은 후보 맨 뒤로 보낸다
     exhausted = {k: v for k, v in (load_json(os.path.join(root, "_data", "revisit_exhausted.json"), {}) or {}).items()
@@ -132,6 +149,7 @@ def main():
             "stale": weeks_between(max(hist), week_id) if hist else None,
         }
         row["exhausted"] = exhausted.get(aid)
+        row["notices"] = notices(a)
         row["delta_pw"] = None if row["delta"] is None else row["delta"] / gap   # 주당 증가분
         (revisit if hist else fresh).append(row)
 
@@ -149,7 +167,7 @@ def main():
             print("   (없음)\n")
             return
         for r in rows:
-            hist = ("분석 " + "·".join(w.replace("2026-", "") for w in r["hist"])) if r["hist"] else "미분석"
+            hist = ("분석 " + "·".join(w.replace(week_id[:5], "") for w in r["hist"])) if r["hist"] else "미분석"
             body = "" if r["has_body"] else "  ⚠본문없음(--pool 확대 필요)"
             if r["delta"] is None:
                 dt = "  Δ신규"
@@ -162,6 +180,8 @@ def main():
             stale = f' · 분석후 {r["stale"]}주 경과' if r["stale"] else ""
             if r.get("exhausted"):
                 stale += f' · ⛔소진({r["exhausted"].get("week", "")})'
+            if r["notices"]:
+                body += "  " + " ".join(r["notices"])
 
             print(f'   {r["rank"]:>2}위 {short(r["views"]):>6}{dt} [{r["cat"]}] {hist}{stale}'
                   f' · 인기 {r["streak"]}주 연속 · {r["read"]}분 · id:{r["id"]}{body}')
@@ -170,8 +190,21 @@ def main():
 
     show(fresh, "① 신규 트랙 — 한 번도 분석하지 않은 글", args.fresh)
     # 재조명은 '조회수 × 마지막 분석 이후 경과 주차'로 정렬(SKILL.md ②). Δ<50은 식은 글로 후순위.
-    revisit.sort(key=lambda r: -(r["views"] * max(1, r["stale"] or 1) * (0.2 if (r["delta_pw"] or 0) < 50 else 1) * (0 if r.get("exhausted") else 1)))
+    revisit.sort(key=lambda r: -(r["views"] * max(1, r["stale"] or 1) * (0.2 if r["delta_pw"] is not None and r["delta_pw"] < 50 else 1) * (0 if r.get("exhausted") else 1)))
     show(revisit, "② 재조명 트랙 — 이미 분석했으나 인기 풀에 남은 글 (우선순위 정렬)", args.revisit)
+
+    fill, fs = wk.get("fill_articles") or [], wk.get("fill_stats") or {}
+    print(f"── ③ 보충 트랙 — 인기 목록 밖의 글 (①+②가 {args.min_cards}장 미만일 때만, 모자란 만큼)")
+    if not fs:
+        print(f"   (미수집 — fetch_trends.py --week {week_id} --fill-only)\n")
+    else:
+        print(f"   {fs['since']}~ 게재 {fs['published']}건 중 인기 표시 {fs['popular_flagged']}건 제외")
+        for a in fill:
+            r = a["raw"]
+            print(f'   최근 게재분 {a["recent_rank"]:>2}위 {short(r["view_count"]):>6} [{a.get("category")}] {(a.get("published_at") or "")[:10]}'
+                  f' · {a.get("author")} · {r.get("read_time")}분 · id:{a["id"]}  {" ".join(notices(a))}')
+            print(f'        {a["title"][:60]}')
+        print()
 
     nonai = [r for r in arts if "ai" not in [f.lower() for f in ((r.get("raw") or {}).get("category_flags") or [])]]
     print(f"참고: 요즘IT 원본 분류에 AI 플래그가 없는 글 {len(nonai)}건"
@@ -181,7 +214,7 @@ def main():
         print(f"⚠ 본문 미수집 {len(missing)}건: {', '.join(missing)} "
               f"→ fetch_trends.py --week {week_id} --pool 20 --force 로 재수집")
     print("\n선별 기준(SKILL.md ②): 신규는 인기 상위부터, 재조명은 연속 등장이 길고 "
-          "직전 분석 이후 새 각도가 있는 글. 카테고리 5축이 겹치지 않게 조합할 것.")
+          "직전 분석 이후 새 각도가 있는 글. 보충은 최근 게재분 조회수 순. 대표 카테고리가 겹치지 않게 조합할 것.")
 
 
 if __name__ == "__main__":

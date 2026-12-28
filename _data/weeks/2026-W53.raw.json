@@ -768,5 +768,1687 @@
       "thumbnail_image": "/media/news/4012/img-04.png",
       "is_news_scrapped": false
     }
+  ],
+  "recent": [
+    {
+      "id": 4128,
+      "title": "한국 출시 전부터 써본 Muse, 맡긴 일과 못 맡긴 일",
+      "author": {
+        "id": 321,
+        "name": "Justn",
+        "author_url_identifier": "justn_hyeok",
+        "tagline": "작가",
+        "image_url": null
+      },
+      "description": "챗봇은 물어보면 답하고 끝나지만, 에이전트는 시켜둔 일을 계속합니다. 한국 출시 전부터 2개월간 Muse를 매일 써본 개발자가, 아침 브리핑과 메일 감시부터 인스타그램 좋아요 7,248개를 분류한 대량 정리 작업까지 맡겨본 기록이죠. 근거 없는 단정과 과한 장식처럼 규칙으로 바로잡아야 했던 아쉬운 장면도 가감 없이 담겨 있습니다. 개발자로서 코딩 에이전트에는 코드를 맡기지만 생활 에이전트에는 확인을 맡긴다는 구분, 그리고 이 도구의 본질은 자동화가 아니라 위임이라는 결론까지 함께 짚었습니다.",
+      "date_published": "2026-12-28T09:00:17+09:00",
+      "repr_date_published": "4시간 전",
+      "featured": 0,
+      "view_count": 278,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4128/%EB%AE%A4%EC%A6%88%EC%84%AC%EB%84%AC2.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4129,
+      "title": "설치 수 1위 스킬도, '안전' 판정을 받은 스킬도 악성 코드였다",
+      "author": {
+        "id": 307,
+        "name": "요즘 프로덕트 메이커",
+        "author_url_identifier": "FinalCatti",
+        "tagline": "프로덕트 메이커들의 영감이 될 콘텐츠",
+        "image_url": "https://cdn.wishket.com/news_profiles/325770_20260121_44cd5935b35e908a.jpg"
+      },
+      "description": "설치 수 1위 스킬도, 보안 검사에서 '안전' 판정을 받은 스킬도 악성 코드였다면 AI 에이전트 스킬은 무엇을 보고 골라야 할까요? skills.sh에 올라온 악성 스킬 약 1만 개가 왜 걸러지지 않았는지, 사람이 승인해도 AI의 실수를 놓친다는 문제를 카카오페이 QA팀이 어떤 검증 구조로 풀었는지, 글을 쓸 곳에서 말하면 다듬어서 바로 입력해 주는 클로드 '빠른 쓰기'까지. 이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다.",
+      "date_published": "2026-12-25T09:00:17+09:00",
+      "repr_date_published": "3일 전",
+      "featured": 0,
+      "view_count": 1227,
+      "read_time": 13,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "프로덕트",
+          "flag": "product",
+          "order": 7,
+          "og_title": "IT 프로덕트 이야기들 | 요즘IT",
+          "og_description": "프로덕트를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_product.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4129/02b-skills-audits-pass.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4127,
+      "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?  ",
+      "author": {
+        "id": 138,
+        "name": "디논",
+        "author_url_identifier": "design_nonri",
+        "tagline": "UXer-AI 협업",
+        "image_url": "https://cdn.wishket.com/news_profiles/238364_20260818_5bf5e7c343520a4e.png"
+      },
+      "description": "이케아 코리아가 연 엑스플로어 스튜디오는 완성품을 선보이는 쇼룸이 아니라, 매장과 온라인몰처럼 실제 구매가 일어나는 현장에서 아이디어를 실험하고 검증하는 공간입니다. 들여다보면 아이디오(IDEO)의 인간 중심 디자인(HCD) 프레임워크, 즉 탐색·개발·도입 세 단계를 교과서적으로 실천하고 있다는 걸 알 수 있는데요. 이케아 푸드 계산대 자동화와 주방 운영 실험, 바르셀로나의 AI 반품 가이드, 코펜하겐의 매장 음악 실험까지, 섣부른 기술 도입이 오히려 UX를 해칠 수 있다는 판단 아래 사람과 기술의 역할을 다시 나누는 과정을 정리했습니다.",
+      "date_published": "2026-12-24T15:00:17+09:00",
+      "repr_date_published": "3일 전",
+      "featured": 0,
+      "view_count": 416,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "비즈니스",
+          "flag": "business",
+          "order": 6,
+          "og_title": "IT 비즈니스 이야기들 | 요즘IT",
+          "og_description": "비즈니스를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_business.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4127/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4125,
+      "title": "FDE 해커톤 대상 수상자가 구현보다 먼저 한 일",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "지난 12월 12일에 열린 FDE 해커톤 '포워드톤'에서는 참가자들이 실제 기업 다섯 곳의 AX 과제를 받아, 기업 담당자에게 직접 묻고 답을 들으며 해법을 찾았습니다. 이 자리에서 대상을 받은 정정훈 님은 무언가를 만드는 데 시간을 쓰기보다, 기업 담당자와 다른 참가자들의 이야기를 듣는 데 집중했다고 하는데요. 그러면서 기업이 이미 같은 방향을 고민해 왔다는 걸 알게 됐고, 새로 구축하는 대신 외부 SaaS를 도입해 작게 시작하자고 제안했습니다. 그가 현장에서 어떤 판단을 내렸는지, 그리고 기업의 AX를 돕는 일을 어떻게 바라보는지 인터뷰를 통해 들어 봤습니다.",
+      "date_published": "2026-12-24T14:00:17+09:00",
+      "repr_date_published": "3일 전",
+      "featured": 102,
+      "view_count": 6501,
+      "read_time": 11,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4125/img-02.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4123,
+      "title": "공공 SI 표준정의서, 이제는 클로드 코드에게 줍니다",
+      "author": {
+        "id": 331,
+        "name": "성우디",
+        "author_url_identifier": "heyjit",
+        "tagline": "기획자",
+        "image_url": "https://cdn.wishket.com/news_profiles/329029_20260902_78e42b794f5ff992.png"
+      },
+      "description": "AI로 화면을 설계하다 보면, 한 장씩 볼 때는 그럴듯하던 화면이 이어 놓았을 때 서로 맞지 않는 경우가 생깁니다. 낯설지 않은 문제였습니다. 공공 SI 사업에서 개발자 수십 명이 각자 화면을 설계할 때 생기던 문제와 같았기 때문입니다. 그때 쓰던 '표준정의서'를, 이번에는 화면 기준을 정리한 마크다운(.md) 파일로 만들어 클로드 코드에 먼저 건넸습니다. 기준 문서를 먼저 읽게 한 뒤로는 핵심 기획 의도만 전달해도 결이 맞는 결과물이 나왔고, 수정 요청과 토큰 사용량도 함께 줄었습니다.",
+      "date_published": "2026-12-24T09:00:17+09:00",
+      "repr_date_published": "4일 전",
+      "featured": 103,
+      "view_count": 2930,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "IT서비스",
+          "flag": "itservice",
+          "order": 3,
+          "og_title": "IT서비스 이야기들 | 요즘IT",
+          "og_description": "개발사, SI기업, 시스템 구축 이야기를 만나보세요.",
+          "og_image": "/media/news/category/ogimage_itservice.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4123/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4124,
+      "title": "AI 에이전트 10개를 MCP 공용 기억으로 묶은 관제 구축기",
+      "author": {
+        "id": 100,
+        "name": "곰씨네 IT 블로그",
+        "author_url_identifier": "wisizkai",
+        "tagline": "Developer, Blogger",
+        "image_url": "https://cdn.wishket.com/news_profiles/15499_20230719_44deaa45cdc4138b.jpg"
+      },
+      "description": "AI 코딩 에이전트를 여러 개 함께 돌리다 보면, 일은 AI가 하는데 정작 지치는 쪽은 사람이라는 느낌이 듭니다. 하루 100개쯤 되는 판단 요청에 답하다가 나중에는 읽지도 않고 yes나 okay만 치게 됐다면, 구조부터 손봐야 할 신호겠죠. 그래서 프로젝트별·전문 영역별 에이전트 10개를 총괄 매니저 중심으로 묶고, 모든 AI가 함께 쓰는 기억 저장소 애트리멤(AtriMem)을 MCP로 연결했습니다. 그 결과 하루 판단은 40~50개에서 20~30개로 줄었고, 머지와 운영 반영까지 맡긴 이틀 동안 PR 100여 건이 처리됐습니다.",
+      "date_published": "2026-12-23T14:00:17+09:00",
+      "repr_date_published": "4일 전",
+      "featured": 101,
+      "view_count": 4388,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4124/img-02.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4120,
+      "title": "실제 카드를 재서 그리는 스켈레톤, skullet 도입기",
+      "author": {
+        "id": 310,
+        "name": "핸디",
+        "author_url_identifier": "rkdrudtjr159",
+        "tagline": "편리함을 설계하는\u001d개발자",
+        "image_url": "https://cdn.wishket.com/news_profiles/367488_20260202_f59f555b5cf739d6.jpg"
+      },
+      "description": "로딩 화면은 늘 '나중에 다듬자' 목록에 들어가지만, 검색으로 처음 들어온 유저에게는 그 로딩 화면이 곧 첫인상입니다. 스켈레톤은 회색 박스를 그리는 일이 아니라, 진짜 카드가 들어올 자리를 미리 잡아 두는 일이라는 걸 skullet을 도입하며 다시 확인했습니다. Next.js 공개 페이지에 실제 카드를 샘플로 재서 그리는 이 라이브러리를 적용해 CLS를 0.139에서 0.000으로 줄인 과정과, LCP를 실제로 줄인 데이터 경계 분리, SSR에서 부딪힌 함정까지 정리했습니다.",
+      "date_published": "2026-12-23T09:00:17+09:00",
+      "repr_date_published": "5일 전",
+      "featured": 0,
+      "view_count": 721,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4120/img-06.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4118,
+      "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+      "author": {
+        "id": 129,
+        "name": "데브오웬",
+        "author_url_identifier": "dev_owen",
+        "tagline": "웹프론트엔드 엔지니어 데브오웬입니다",
+        "image_url": "https://cdn.wishket.com/news_profiles/243208_20230718_afb356393e24a729.jpg"
+      },
+      "description": "디자이너 없이 혼자 모바일 앱 ‘잇다’를 만들고 있습니다. AI 덕분에 개발 속도는 빨라졌지만, 만들어 놓고 보니 정작 저도 쓰기 불편한 화면이 많았는데요. 그래서 Claude Code에 Mobbin MCP를 연결해, 실제 앱 화면을 참고하며 일주일 동안 잇다의 화면을 고쳤습니다. 시간 계산을 사용자에게 맡기던 일정표, 일시정지부터 눌러야 했던 사진첩, 받지 못한 배지가 먼저 보이던 배지 화면까지 하나씩 손봤습니다. 그런데 가장 오래 고민한 건 폰트나 색상이 아니라, 앱을 켰을 때 달력과 목록 중 무엇을 먼저 보여줄지였습니다.",
+      "date_published": "2026-12-22T14:00:17+09:00",
+      "repr_date_published": "5일 전",
+      "featured": 104,
+      "view_count": 7502,
+      "read_time": 11,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4118/img-02.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4092,
+      "title": "정부가 키우는 ‘K-FDE’ 2만 명, 어떤 일을 할까?",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "정부가 FDE를 정책 이름으로 내걸었습니다. 산업통상부는 2027년부터 해마다 약 5천 명씩, 2030년까지 2만 명을 길러 그중 1만 명 이상을 제조 현장에 배치한다는 'K-FDE 육성방안'을 내놨는데요. 국내 제조기업의 82.3%가 아직 AI를 활용하지 못하고, 가장 큰 어려움으로 인력난을 꼽은 상황에서 나온 계획입니다. 정부가 '현장 밀착형 AI 주치의'라 부르는 이 인력이 어떤 경로로 배치되는지, 기대되는 점 4가지와 우려되는 점 5가지, 현직 FDE와 준비생·기업이 지금 해 둘 일까지 정리했습니다.",
+      "date_published": "2026-12-22T09:00:17+09:00",
+      "repr_date_published": "6일 전",
+      "featured": 104,
+      "view_count": 5083,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4092/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4102,
+      "title": "초보 AX 담당자가 놓치는 AX 순서: 유통 회사 8곳 사례",
+      "author": {
+        "id": 334,
+        "name": "위시켓 AIDP",
+        "author_url_identifier": "bck_crafttt",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/325764_20260911_d6c9ab44480ae36e.jpg"
+      },
+      "description": "유통 회사에서 AX를 처음 맡은 담당자들이 가장 많이 묻는 질문은 AI로 이 일을 줄일 수 있느냐는 것입니다. 그런데 함께 문제를 풀어온 유통 회사 8곳 가운데 AI부터 도입한 회사는 없었습니다. 전기자재 유통사 F는 품목·재고·주문 자료를 한곳에 쌓을 ERP부터 만든 뒤 AI를 그다음에 두었고, 의료기기 유통사 E는 카카오톡 주문의 판단 기준을 규칙으로 남긴 다음에야 AI를 붙였습니다. 두 회사가 시작한 곳은 달랐지만 기준은 같았습니다. 시스템, 데이터, 일의 흐름, AI로 이어지는 네 단계 순서를 여덟 회사의 선택과 함께 정리했습니다.",
+      "date_published": "2026-12-21T15:00:17+09:00",
+      "repr_date_published": "6일 전",
+      "featured": 0,
+      "view_count": 1232,
+      "read_time": 6,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "비즈니스",
+          "flag": "business",
+          "order": 6,
+          "og_title": "IT 비즈니스 이야기들 | 요즘IT",
+          "og_description": "비즈니스를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_business.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4102/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4100,
+      "title": "OpenCode는 왜 Tauri 대신 Electron을 선택했나",
+      "author": {
+        "id": 321,
+        "name": "Justn",
+        "author_url_identifier": "justn_hyeok",
+        "tagline": "작가",
+        "image_url": null
+      },
+      "description": "타우리는 가볍다고 알려졌는데, 왜 무거운 일렉트론으로 갔을까요? OpenCode 팀이 2026년 5월 타우리(Tauri)에서 일렉트론(Electron)으로 갈아탄 이유를, 두 버전을 직접 설치해 시작 시간·번들 크기·렌더링을 실측해 대조했습니다. 번들 크기는 2배가 됐고 창이 뜨는 시간은 6배 길어졌지만, 서버를 내장 노드로 직접 돌려 데스크톱 서버 기동은 1.6초 빨라지고 플랫폼마다 다른 웹뷰에 의존하지 않게 된 셈이죠. OpenCode가 원한 건 가벼운 셸이 아니라 어디서나 같은 서버였습니다.",
+      "date_published": "2026-12-21T14:00:17+09:00",
+      "repr_date_published": "6일 전",
+      "featured": 0,
+      "view_count": 4267,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4100/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4095,
+      "title": "Claude 스프레드시트·화이트보드·데이터, 매달 하는 일에 써 보니",
+      "author": {
+        "id": 261,
+        "name": "효빈",
+        "author_url_identifier": "hbin12212",
+        "tagline": "프론트엔드 개발자 | 교육자",
+        "image_url": "https://cdn.wishket.com/news_profiles/320678_20260715_02fb93140ff83ab4.png"
+      },
+      "description": "지금까지는 Claude에 표나 일정을 만들어 달라고 해도, 그 결과는 대화 창 안에서만 확인할 수 있었습니다. 표는 엑셀이나 구글 시트로 옮겨 붙이고 일정은 캘린더나 노션으로 다시 옮겨 적어야 했는데, 숫자 하나를 고치고 싶어지면 그때부터는 Claude가 아니라 제가 직접 고쳐야 했죠. 앤트로픽이 이 마지막 단계를 Claude 안으로 들인 스프레드시트, 화이트보드, 데이터를 내놓으면서, 강의 판매 정리표와 12월 콘텐츠 일정을 이 도구로 직접 짜 보고 예시 판매 데이터로 대시보드까지 만들어 본 과정을 정리했습니다.",
+      "date_published": "2026-12-21T09:00:17+09:00",
+      "repr_date_published": "2026.12.21.",
+      "featured": 0,
+      "view_count": 1867,
+      "read_time": 11,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4095/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4094,
+      "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
+      "author": {
+        "id": 338,
+        "name": "하치",
+        "author_url_identifier": "hachi008",
+        "tagline": "프론트엔드 개발자",
+        "image_url": null
+      },
+      "description": "제가 일하는 팀은 개발자 6명에 QA 담당자가 1명입니다. AI 코딩 에이전트를 쓰기 시작하면서 화면이 하루에도 몇 번씩 바뀌고 있고, 11월 한 달 동안 제가 만든 커밋만 268개였습니다. 그래서 QA 담당자가 테스트와 판정에 시간을 쓸 수 있도록, 제가 맡은 서비스 3개는 AI 에이전트와 함께 시나리오를 만들어 넘기기로 했습니다. 다만 코드에 버그가 있으면 에이전트는 그 버그를 정상이라고 적습니다. 3개월 동안 시나리오를 어떻게 바꿔 왔는지, AI가 쓴 시나리오가 어디서 틀렸는지 정리했습니다.",
+      "date_published": "2026-12-18T14:37:52+09:00",
+      "repr_date_published": "2026.12.18.",
+      "featured": 0,
+      "view_count": 3469,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4094/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4119,
+      "title": "AI로 배울수록 멍청해지는 중입니다",
+      "author": {
+        "id": 341,
+        "name": "장대청",
+        "author_url_identifier": "manager_daechung",
+        "tagline": "위시켓 교육사업부 리더",
+        "image_url": "https://cdn.wishket.com/news_profiles/290888_20261216_1a2aa8376b40babe.jpg"
+      },
+      "description": "AI와 열흘을 들여 만든 기획안인데, 누구의 어떤 문제를 푸느냐는 질문에 답이 떠오르지 않았습니다. 저는 그 기획안을 쓴 적이 없었던 거죠. 스치듯 보고, 어색한 걸 골라, 다시 써 달라 시켰을 뿐입니다. 초안을 통째로 맡기는 것은 사고를 모조리 맡기는 일이고, 관점과 개성이 생겨날 씨앗을 씹어 없애는 일입니다. AI로 배울수록 멍청해지는 것은 AI가 똑똑해서가 아니라 넘어질 곳이 사라졌기 때문입니다. 글쓰기에서 출발해 설명 깊이의 착각, 레비스트로스의 손재주꾼, 사례·결과물·AI 챔피언으로 짚는 교육의 방향까지 이 시대를 살아가는 고민을 담았습니다.",
+      "date_published": "2026-12-18T14:00:17+09:00",
+      "repr_date_published": "2026.12.18.",
+      "featured": 105,
+      "view_count": 12178,
+      "read_time": 14,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4119/gre6107c30bdf3-02.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4107,
+      "title": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까",
+      "author": {
+        "id": 307,
+        "name": "요즘 프로덕트 메이커",
+        "author_url_identifier": "FinalCatti",
+        "tagline": "프로덕트 메이커들의 영감이 될 콘텐츠",
+        "image_url": "https://cdn.wishket.com/news_profiles/325770_20260121_44cd5935b35e908a.jpg"
+      },
+      "description": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까요? 경력과 포트폴리오 대신 일정 조율 캘린더 과제 하나로 결과물 600개를 받은 토스의 과제 설계와 평가 기준, 깃랩이 이슈 페이지마다 사람 눈에는 보이지 않게 넣은 AI용 지시문을 두고 나온 비판, 결론부터 쓰고 숫자마다 출처를 남기는 맥킨지 스타일 발표 자료 클로드 스킬까지. 이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다.",
+      "date_published": "2026-12-18T09:00:17+09:00",
+      "repr_date_published": "2026.12.18.",
+      "featured": 0,
+      "view_count": 4599,
+      "read_time": 13,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "프로덕트",
+          "flag": "product",
+          "order": 7,
+          "og_title": "IT 프로덕트 이야기들 | 요즘IT",
+          "og_description": "프로덕트를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_product.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4107/03-toss-challenge-cover.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4101,
+      "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+      "author": {
+        "id": 307,
+        "name": "요즘 프로덕트 메이커",
+        "author_url_identifier": "FinalCatti",
+        "tagline": "프로덕트 메이커들의 영감이 될 콘텐츠",
+        "image_url": "https://cdn.wishket.com/news_profiles/325770_20260121_44cd5935b35e908a.jpg"
+      },
+      "description": "대신 예약하고, 주문하고, 전화까지 거는 AI 에이전트가 쏟아지는데, 무엇이 다를까요? 피클, 오픈AI 닷츠, 메타 뮤즈, 앤트로픽 클로드 듀엣, 구글 제미나이 에이전트, 네이버 버드의 가격과 쓰는 곳, 잘하는 일, 국내외 사용 후기부터 상황별로 써볼 만한 에이전트와 서비스를 만드는 사람이 눈여겨볼 점까지. 지금 한국에서 쓸 수 있는 AI 에이전트 6개를 비교했습니다.",
+      "date_published": "2026-12-17T15:00:17+09:00",
+      "repr_date_published": "2026.12.17.",
+      "featured": 0,
+      "view_count": 14412,
+      "read_time": 11,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "프로덕트",
+          "flag": "product",
+          "order": 7,
+          "og_title": "IT 프로덕트 이야기들 | 요즘IT",
+          "og_description": "프로덕트를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_product.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4101/07-thumb-collage.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4093,
+      "title": "[인터뷰] 현직 FDE는 왜 FDE 커뮤니티를 만들었을까?",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "“FDE가 뭔가요?”, “제가 하던 일도 FDE인가요?” FDE 커뮤니티 ‘비욘드디플로이’ 채팅방에 가장 자주 올라오는 질문입니다. FDE의 경험은 고객사의 보안과 계약에 묶여 좀처럼 밖으로 나오지 않아, 이 일을 알 기회가 드물기 때문이죠. 위시켓 AIDP의 강동현 FDE가 커뮤니티를 만든 것도 이 때문입니다. 문제를 다시 정의하고, 직접 만들고, 경영진까지 설득하는 FDE를 그는 농담 반 진담 반으로 ‘슈퍼맨’이라 부르는데요. FDE는 정말 모든 걸 다 잘해야 할까요? 현장에서 FDE로서 어떻게 일하고, 또 커뮤니티는 어떻게 운영하고 있는지 직접 들어봤습니다.",
+      "date_published": "2026-12-17T14:00:17+09:00",
+      "repr_date_published": "2026.12.17.",
+      "featured": 0,
+      "view_count": 813,
+      "read_time": 13,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4093/%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B0%95%EB%8F%99%ED%98%84FDE_%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4085,
+      "title": "보안 담당자가 SSO 밖 서비스 계정부터 챙겨야 하는 이유",
+      "author": {
+        "id": 336,
+        "name": "Tellingsecu",
+        "author_url_identifier": "Tellingsecu",
+        "tagline": "비즈니스를 아는 IT 리스크 통역사",
+        "image_url": null
+      },
+      "description": "어느 날 상위 조직에서 모든 시스템의 패스워드와 인증서를 전면 교체하라는 지시가 내려왔습니다. 기한은 '즉시'였지만 지시 어디에도 이유는 없었습니다. 서비스 계정은 시스템끼리 로그인할 때 쓰는 계정이라, 패스워드를 바꾸는 순간 연동이 같이 끊길 수 있는데, 주문·배송 시스템과 ERP 연계까지 걸려 있었습니다. 보안은 빨리 전부 바꾸는 게 맞고 운영은 순서대로 바꾸는 게 맞다면, 이유를 모르는 상태에서는 무게를 둘 기준이 없는 셈이죠. 그 뒤에 돌아본 진짜 문제와, 비밀번호 관리 도구 하나로 사후약방문을 피할 수 있었는지까지 정리했습니다.",
+      "date_published": "2026-12-17T09:00:17+09:00",
+      "repr_date_published": "2026.12.17.",
+      "featured": 0,
+      "view_count": 1275,
+      "read_time": 8,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4085/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4097,
+      "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "가상으로 만든 데이터와 환경, 정해진 로직대로 굴러가는 에이전트로는 현실을 온전히 알 수 없습니다. 실제 회사에는 문서에 적히지 않은 사정이 있고, 무엇이 진짜 문제인지는 담당자에게 물어봐야 겨우 드러나곤 하죠. 그래서 요즘IT는 위시켓 AIDP와 함께, 실제 기업이 바꾸고 싶은 업무를 내놓고 담당자가 현장에서 답하는 FDE 해커톤 포워드톤을 열었습니다. 심사로 모신 100명이 기업 다섯 곳의 과제를 두고 무엇을 묻고 무엇을 제안했는지, 그 하루를 따라가 봤습니다.",
+      "date_published": "2026-12-16T14:00:17+09:00",
+      "repr_date_published": "2026.12.16.",
+      "featured": 0,
+      "view_count": 1668,
+      "read_time": 9,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        },
+        {
+          "name": "트렌드",
+          "flag": "trend",
+          "order": 9,
+          "og_title": "IT 트렌드 이야기들 | 요즘IT",
+          "og_description": "트렌드에 관한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_trend.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4097/img-18.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4088,
+      "title": "비개발자가 LLM 위키 만들어 콘텐츠 기획에 쓰기까지",
+      "author": {
+        "id": 138,
+        "name": "디논",
+        "author_url_identifier": "design_nonri",
+        "tagline": "UXer-AI 협업",
+        "image_url": "https://cdn.wishket.com/news_profiles/238364_20260818_5bf5e7c343520a4e.png"
+      },
+      "description": "세컨드 브레인이라 불리는 LLM 위키, 느낌만으로 코딩할 수 있다는 이 시대에 비개발자도 만들어 볼 수 있을지, 만든 뒤에는 어떻게 활용할 수 있을지 다뤄 본다. 옵시디언 세팅부터 클로드 코드 CLI 설치, 태그·자동화 규칙 붙이기까지 7단계를 거쳐 위키를 완성했고, 워크슬롭 관련 지식 노트 3개를 연결해 콘텐츠 기획안과 블로그 초안까지 뽑아본 활용기를 담았다. 기술 지식보다 직접 고군분투한 기록에 가까워, LLM 위키를 망설이던 비개발자에게도 참고가 될 만하다.",
+      "date_published": "2026-12-16T09:00:17+09:00",
+      "repr_date_published": "2026.12.16.",
+      "featured": 0,
+      "view_count": 5647,
+      "read_time": 11,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "기획",
+          "flag": "plan",
+          "order": 4,
+          "og_title": "IT 기획 이야기들 | 요즘IT",
+          "og_description": "기획을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_plan.png"
+        },
+        {
+          "name": "디자인",
+          "flag": "design",
+          "order": 5,
+          "og_title": "IT 디자인 이야기들 | 요즘IT",
+          "og_description": "디자인을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_design.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4088/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4083,
+      "title": "20억 물류 자동화 제안서, PM이 다시 짠 순서",
+      "author": {
+        "id": 267,
+        "name": "신대리",
+        "author_url_identifier": "holiymusic",
+        "tagline": "AI, 비즈니스 콘텐츠 크리에이터",
+        "image_url": "https://cdn.wishket.com/news_profiles/307262_20250225_93a0e4b167eb692f.jpg"
+      },
+      "description": "제안서 제출까지 2주, 실제로 쓸 수 있는 시간은 1주일뿐이었던 국내 1위 타이어 기업의 20억 원 물류 자동화 프로젝트. 연구소는 기술을, 영업은 약속을 말하는데 정작 고객이 왜 예산을 쓰는지는 제안서에 보이지 않았습니다. 그래서 질문을 바꿨습니다. '우리에게 어떤 기술이 있는가'가 아니라 '고객은 무엇을 해결하려고 예산을 쓰는가'. RFP와 현장 데이터를 다시 읽고 경쟁사 레퍼런스 대신 AGV와 자율이동로봇(AMR)을 함께 쓰는 해법을 제시해 우선협상 대상자로 선정된 과정을, 피지컬 AI 제안서를 쓰기 전에 스스로 답할 다섯 가지 질문으로 정리했습니다.",
+      "date_published": "2026-12-15T14:00:17+09:00",
+      "repr_date_published": "2026.12.15.",
+      "featured": 0,
+      "view_count": 1516,
+      "read_time": 9,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "기획",
+          "flag": "plan",
+          "order": 4,
+          "og_title": "IT 기획 이야기들 | 요즘IT",
+          "og_description": "기획을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_plan.png"
+        },
+        {
+          "name": "비즈니스",
+          "flag": "business",
+          "order": 6,
+          "og_title": "IT 비즈니스 이야기들 | 요즘IT",
+          "og_description": "비즈니스를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_business.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4083/img-01.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4087,
+      "title": "AI로 요구사항 비교해도 코드를 다시 여는 이유(일본 4년차 개발자)",
+      "author": {
+        "id": 287,
+        "name": "김동혁",
+        "author_url_identifier": "donghyuk65",
+        "tagline": "일본에서 활동하는 웹개발자",
+        "image_url": "https://cdn.wishket.com/news_profiles/339279_20250317_ad8af2b93287b10e.jpg"
+      },
+      "description": "아침 정례회의에 들어갈 때만 해도 회계 프로그램 문서를 쓰기로 했는데, 오후 내내 예전 코드만 들여다본 날이 있습니다. 일본에서 개발자로 일한 지 4년 차, SES 회사 소속으로 일본 대기업 고객사의 회계 프로그램을 집에서 개발하고 있는데요. SAP에서 받아 오는 데이터 범위를 넓히는 일로 기존 기능 문서와 새 요구사항을 맞춰 보고, 팀원의 코드가 빌드되지 않아 긴급회의가 열린 날까지 겪은 한 주를 돌아봤습니다. 일본 취업을 준비한다면 '제가 들어가면 처음 맡을 일은 뭔가요?' 하고 물어보셨으면 하는 이유도 함께 적었습니다.",
+      "date_published": "2026-12-15T09:00:17+09:00",
+      "repr_date_published": "2026.12.15.",
+      "featured": 0,
+      "view_count": 2632,
+      "read_time": 9,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4087/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4084,
+      "title": "AI로 쓴 글이 재미 없는 이유(책 4권으로 내 문체를 가르쳐보기)",
+      "author": {
+        "id": 154,
+        "name": "조훈(Hoon Jo)",
+        "author_url_identifier": "pagaia",
+        "tagline": "CNCF & AAIF 앰버서더",
+        "image_url": "https://cdn.wishket.com/news_profiles/238906_20230719_147e64cd2f3d779d.jpg"
+      },
+      "description": "AI에게 초안을 맡기면 맞춤법도 구성도 깔끔한데 막상 읽어 보면 글의 맛이 없습니다. 틀린 곳은 없지만 누가 작성했는지 알 수 없는 문장이 남는 셈이죠. 그래서 그동안 집필한 책 4권과 기고 글 20편을 재료로 삼아 제 문체 자체를 규칙으로 만드는 작업을 해봤습니다. 규칙을 몇 달 쌓고 난 지금은 AI가 작성한 문장을 거의 수정하지 않고 그대로 쓰는데, 그 과정에서 금지 표현 사전이 25개에서 260개 넘게 늘고 문체 규칙은 115번 개정됐습니다.",
+      "date_published": "2026-12-14T14:00:18+09:00",
+      "repr_date_published": "2026.12.14.",
+      "featured": 0,
+      "view_count": 4746,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4084/img-02.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4081,
+      "title": "AI가 코드 짜는 시대, 내가 Rust를 고른 이유",
+      "author": {
+        "id": 321,
+        "name": "Justn",
+        "author_url_identifier": "justn_hyeok",
+        "tagline": "작가",
+        "image_url": null
+      },
+      "description": "AI가 코드를 쓰는 시대, 언어를 고른다는 건 '어떤 언어가 빠른지'가 아니라 '누가 실수를 잡아 주는지'의 문제에 가깝다. 사람이 다 읽을 수 없는 양의 코드가 나오는 시대에, 검수자는 사람이 아니라 컴파일러여야 했다는 판단으로 CLI 도구 brgr을 Rust로 만들고 64일 동안 95번 릴리스했다. 아무도 읽지 않은 PR에서 상수를 import하지 않아 생긴 조용한 버그를 컴파일러가 잡아낸 장면, 그리고 리눅스 CI만 실패했던 11월의 대가도 함께 짚는다. 그래서 지금, 언제 Rust를 고르고 언제 다른 언어를 골라야 할까.",
+      "date_published": "2026-12-14T09:00:17+09:00",
+      "repr_date_published": "2026.12.14.",
+      "featured": 0,
+      "view_count": 6854,
+      "read_time": 9,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4081/img-02.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4082,
+      "title": "코딩 세션 대신 봇 8개에게 일을 맡겨 보니",
+      "author": {
+        "id": 333,
+        "name": "이정민",
+        "author_url_identifier": "jeongmin1604",
+        "tagline": "그냥 이유 없이 AI가 좋은 빌더",
+        "image_url": "https://cdn.wishket.com/news_profiles/244136_20260909_63697fe2c20a72c6.png"
+      },
+      "description": "코딩 에이전트 세션을 여러 개 열어 두면 작업 하나하나는 빨라지지만, 결과를 다른 세션으로 옮기고 다음 일을 지시하는 일은 여전히 사람의 몫으로 남습니다. 일손을 덜려고 창을 늘렸는데 오히려 창 사이를 바쁘게 오가며 맥락을 나르는 관리자가 되어버린 셈이죠. 그래서 역할과 기억, 권한, 루틴을 가진 봇에게 업무 흐름을 맡기고 판단할 때만 개입하는 봇 맥싱(Botmaxxing)으로 일하는 방식을 바꿔봤습니다. 지금은 Grok Bot 한 명과만 대화하고 Code·Ops·Research 등 여섯 봇이 나누어 맡는 구성과 서버 연결 시행착오까지 정리했습니다.",
+      "date_published": "2026-12-11T14:00:17+09:00",
+      "repr_date_published": "2026.12.11.",
+      "featured": 0,
+      "view_count": 4344,
+      "read_time": 15,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4082/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4090,
+      "title": "인스타그램에 자꾸 보이는 뮤즈, 메타의 AI 비서는 뭘 해줄까",
+      "author": {
+        "id": 307,
+        "name": "요즘 프로덕트 메이커",
+        "author_url_identifier": "FinalCatti",
+        "tagline": "프로덕트 메이커들의 영감이 될 콘텐츠",
+        "image_url": "https://cdn.wishket.com/news_profiles/325770_20260121_44cd5935b35e908a.jpg"
+      },
+      "description": "요즘 인스타그램에 자꾸 보이는 뮤즈, 메타의 AI 비서는 뭘 해줄까요? 12월 10일 한국에 출시된 메타의 AI 에이전트 뮤즈가 대신해주는 일과 먼저 출시된 나라의 식당과 웹사이트가 겪은 일, 이미지 속 물체만 골라 고치는 구글 나노 바나나 3, AI로 만든 화면에서 자주 보이는 요소 8가지와 피하는 법까지. 이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다.",
+      "date_published": "2026-12-11T09:00:17+09:00",
+      "repr_date_published": "2026.12.11.",
+      "featured": 0,
+      "view_count": 3908,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "프로덕트",
+          "flag": "product",
+          "order": 7,
+          "og_title": "IT 프로덕트 이야기들 | 요즘IT",
+          "og_description": "프로덕트를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_product.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4090/02b-muse-jolly.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4086,
+      "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "큰 조직에서 여러 팀 코드에 같은 패치를 넣으려면 팀마다 미팅을 잡아 설명하고 질문에 답하는 데만 최소 일주일이 걸립니다. CJ올리브영은 6개월 넘게 미뤄지던 SDK 패치를, 프롬프트를 나눠 주는 방식으로 미팅 없이 6시간 만에 끝냈습니다. 구현과 협의가 이렇게 빨라진 만큼 이제는 풀어야 할 문제를 무엇으로 정의하고 어떻게 접근하는지가 더 중요해졌다는 것이 김환 테크플랫폼센터장(CTO)의 진단입니다. 문제를 찾는 FDE를 두고, 코딩 테스트 대신 AI 과제로 개발자를 뽑고, 그럼에도 주니어를 계속 뽑는 이유까지 들어봤습니다.",
+      "date_published": "2026-12-10T14:00:17+09:00",
+      "repr_date_published": "2026.12.10.",
+      "featured": 0,
+      "view_count": 19392,
+      "read_time": 12,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4086/img-01.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4077,
+      "title": "고객 의뢰부터 발표까지, FDE·AX 해커톤에서는 무엇을 얻을까?",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "FDE 해커톤은 무엇을 만들지보다 무엇을 묻는지부터 봅니다. 참가자는 ‘고객’에게 일을 의뢰받고, 질문을 던져 요청 뒤에 숨은 진짜 문제를 찾아야 하죠. FDE톤, 포워드톤, 코파톤, AX 인재전쟁, SK하이닉스 AI 해커톤, KT 에이전트 캠프까지 2026년 국내 FDE·AX 해커톤 6개를 살펴보고, 누가 참가할 수 있는지, 상을 받으면 무엇을 얻는지, 어떻게 준비하면 좋을지 정리했습니다.",
+      "date_published": "2026-12-10T09:00:17+09:00",
+      "repr_date_published": "2026.12.10.",
+      "featured": 0,
+      "view_count": 1072,
+      "read_time": 17,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4077/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4080,
+      "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
+      "author": {
+        "id": 90,
+        "name": "그릇",
+        "author_url_identifier": "Iamgroot",
+        "tagline": "0과 1 사이, 이커머스 AX 기획자",
+        "image_url": "https://cdn.wishket.com/news_profiles/246667_20250716_466c1270d16fcfbd.jpg"
+      },
+      "description": "1년 전만 해도 Sora 2, Veo 3.1, Kling 2.5로 10초짜리 영상을 만드는 것 자체가 놀라웠다면, 지금은 캐릭터와 감정까지 일관되게 연출할 수 있을 만큼 달라졌습니다. 기획부터 편집까지 따로 돌리던 도구들을 안티그래비티로 직접 엮은 AI 에이전트와 클로드에 힉스필드·클링·수노를 MCP로 연결하는 방식, 이 두 가지로 뮤직비디오와 숏드라마를 직접 만들어 비용과 쓰임새를 비교해 봤습니다. 두 방식의 차이는 영상 품질보다 어떤 콘텐츠를 반복해서 만드느냐에서 갈렸고, 마지막까지 남는 질문은 도구가 아니라 이야기의 힘이었습니다.",
+      "date_published": "2026-12-09T14:00:17+09:00",
+      "repr_date_published": "2026.12.09.",
+      "featured": 0,
+      "view_count": 6394,
+      "read_time": 9,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "기획",
+          "flag": "plan",
+          "order": 4,
+          "og_title": "IT 기획 이야기들 | 요즘IT",
+          "og_description": "기획을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_plan.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4080/img-02.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4079,
+      "title": "클로드 코드로 토스 미니앱을 혼자 출시하며 놓친 4가지",
+      "author": {
+        "id": 180,
+        "name": "개발자H",
+        "author_url_identifier": "developerh4807",
+        "tagline": "8년차 현업 스타트업 개발자입니다.",
+        "image_url": "https://cdn.wishket.com/profiles/258927_20230921_698b81741a1d7ef7.jpg"
+      },
+      "description": "혼자 기억력 게임을 만들어 출시하면서, 기획과 구현부터 스토어 아이콘, 광고성 푸시 카피까지 만드는 일은 대부분 클로드 코드(Claude Code)에 맡겼습니다. 그런데 출시 전후로 네 번 걸려 넘어졌습니다. 테스트 환경에서 실행되지 않던 광고 코드, 심사가 문제 삼은 출시 산출물, 콘솔이 세지 못하는 지표, 너무 작은 표본에서 나온 0%까지. 넷 다 실행되지 않으니 문제없다고 넘긴 자리였다는 공통점이 있었습니다. 1인 개발자가 토스 미니앱과 Play 스토어에 게임을 출시하며 AI와 역할을 나눈 과정을 정리했습니다.",
+      "date_published": "2026-12-09T09:00:17+09:00",
+      "repr_date_published": "2026.12.09.",
+      "featured": 0,
+      "view_count": 8196,
+      "read_time": 14,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4079/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4078,
+      "title": "HeyGen·클로바더빙, 무료로 사흘 만에 만든 AI 연사 영상",
+      "author": {
+        "id": 338,
+        "name": "하치",
+        "author_url_identifier": "hachi008",
+        "tagline": "프론트엔드 개발자",
+        "image_url": null
+      },
+      "description": "3분짜리 발표 영상을 사흘 동안 틈틈이 11시간 들여 만들었습니다. 무료 플랜만 써서 돈은 한 푼도 안 들었고요. 얼굴은 좀 어색해도 되지만 목소리는 영상 내내 들린다는 기준 하나로, ElevenLabs 대신 한국어 억양이 자연스러운 클로바더빙을, LatentSync 대신 회사 노트북에서도 돌아가는 HeyGen을 골랐습니다. 눈대중으로 놓았던 아바타 클립을 파형으로 다시 맞춰서 입 모양과 목소리 차이를 0.47초에서 0.1초 안으로 줄인 과정까지 정리했습니다.",
+      "date_published": "2026-12-08T16:00:17+09:00",
+      "repr_date_published": "2026.12.08.",
+      "featured": 0,
+      "view_count": 1165,
+      "read_time": 13,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4078/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4067,
+      "title": "2027년 AI 표준 아키텍처",
+      "author": {
+        "id": 154,
+        "name": "조훈(Hoon Jo)",
+        "author_url_identifier": "pagaia",
+        "tagline": "CNCF & AAIF 앰버서더",
+        "image_url": "https://cdn.wishket.com/news_profiles/238906_20230719_147e64cd2f3d779d.jpg"
+      },
+      "description": "2022년부터 매년 정리해 온 쿠버네티스 표준 아키텍처가 2027년에는 그림 2장으로 나뉘었습니다. 지금까지 쿠버네티스 장에 더해 AI 워크로드만 다루는 AI 장을 새로 그렸는데, 학습보다 추론과 에이전트 쪽에 더 눈길이 갔다는 판단에서 두 영역을 중심으로 구성을 짰다고 합니다. 그래서 MCP·A2A 같은 에이전트 연결 규약부터 추론 라우팅, 추론 서빙, 에이전트 실행 환경, 관측가능성까지 AI 장의 구성 요소를 한 칸씩 짚었습니다. 다만 검증이 끝난 도구만이 아니라 앞으로 많이 쓰일 도구까지 포함한 예측에 가깝다는 점도 짚어둘 만합니다.",
+      "date_published": "2026-12-08T14:00:17+09:00",
+      "repr_date_published": "2026.12.08.",
+      "featured": 0,
+      "view_count": 4933,
+      "read_time": 34,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4067/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4073,
+      "title": "FDE 일 95개를 AI에 맡겼더니 15개만 해결했다",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "코딩은 AI가 다 하는데, FDE 일도 곧 AI 에이전트가 대신하게 될까요? 칭화대·상하이교통대·스탠퍼드대 등의 연구진이 실제 기업 납품 프로젝트를 바탕으로 FDE의 일을 95개 과제로 만들어 최신 AI 모델에 맡겨 봤습니다. 2026년 10월 기준, 가장 잘한 모델도 15개밖에 풀지 못했습니다. AI가 막힌 곳은 코드가 아니라 고객이 말하지 않은 규칙을 찾고, 알아낸 것을 시스템에 옮기고, 누구에게 무엇을 물을지 정하는 일이었습니다. 이번 글에서는 AI에 맡길 일과 사람이 해야 할 일을 나누는 기준을 정리해 봤습니다.",
+      "date_published": "2026-12-08T09:00:17+09:00",
+      "repr_date_published": "2026.12.08.",
+      "featured": 0,
+      "view_count": 3074,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4073/A-03_%EC%8D%B8%EB%84%A4%EC%9D%BC.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4075,
+      "title": "올리브영 장바구니에 상품 하나 담으면 벌어지는 일",
+      "author": {
+        "id": 102,
+        "name": "Creative Owner",
+        "author_url_identifier": "creativeowner",
+        "tagline": "Product Owner",
+        "image_url": "https://cdn.wishket.com/news_profiles/248055_20230718_02e200cef51139ed.jpg"
+      },
+      "description": "휴대폰으로 상품을 장바구니에 담을 때, 그 상품이 어디서 출발하는지 생각해 본 적 있으신가요? 짧은 확인 과정 뒤에서는 물류센터와 매장의 재고, 프로모션 조건, 배송 방식이 동시에 맞물려 있어야 하죠. 올리브영이 연 첫 테크 컨퍼런스 'define:OMNI' 현장을 보니, 장바구니·카탈로그·물류 세 세션 모두 온·오프라인 데이터를 하나로 모으는 유니파이드 커머스(Unified Commerce)를 향하고 있었죠. 통합 장바구니 도입 이후 가장 낮았던 픽업 전환율이 200% 뛴 배경까지, 보이지 않는 연결의 구조를 짚어봤습니다.",
+      "date_published": "2026-12-07T14:00:17+09:00",
+      "repr_date_published": "2026.12.07.",
+      "featured": 0,
+      "view_count": 3267,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "프로덕트",
+          "flag": "product",
+          "order": 7,
+          "og_title": "IT 프로덕트 이야기들 | 요즘IT",
+          "og_description": "프로덕트를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_product.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4075/img-13.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4066,
+      "title": "2027년 쿠버네티스 표준 아키텍처",
+      "author": {
+        "id": 154,
+        "name": "조훈(Hoon Jo)",
+        "author_url_identifier": "pagaia",
+        "tagline": "CNCF & AAIF 앰버서더",
+        "image_url": "https://cdn.wishket.com/news_profiles/238906_20230719_147e64cd2f3d779d.jpg"
+      },
+      "description": "2022년부터 매년 쿠버네티스 표준 아키텍처를 정리해 왔는데, 2027년에는 그림을 쿠버네티스 장과 AI 장, 2장으로 나누었습니다. Ingress NGINX 지원 종료로 미뤄뒀던 Gateway API 구현체는 실리움과 이스티오로 정했고, 신뢰할 수 없는 코드를 격리해 실행하는 샌드박스 런타임 칸도 새로 추가했습니다. 가속기 관리·작업 큐·인증서 관리·이벤트 기반 파드 자동 확장까지 새로 그린 칸과 CNCF 졸업 프로젝트 41개 흐름까지 짚었죠. 다만 표준이라는 제목과 달리, 사실상 지금 시장에 맞는 트렌드에 가깝습니다.",
+      "date_published": "2026-12-07T09:00:17+09:00",
+      "repr_date_published": "2026.12.07.",
+      "featured": 0,
+      "view_count": 7738,
+      "read_time": 36,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4066/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4076,
+      "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
+      "author": {
+        "id": 334,
+        "name": "위시켓 AIDP",
+        "author_url_identifier": "bck_crafttt",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/325764_20260911_d6c9ab44480ae36e.jpg"
+      },
+      "description": "“시스템은 도입했는데 현장은 엑셀로 돌아가요.” AX를 처음 맡은 담당자들이 자주 하는 고민입니다. 이런 고민을 AI로 바로 풀고 싶지만, ERP에 바로 붙인 AI는 ERP 안의 데이터만 보고 창고 사정은 모릅니다. 처음엔 쓸 만해도 회사가 커질수록 쓸모가 줄어드는 이유입니다. 위시켓 AIDP가 여러 기업의 AX를 함께하며 정리한 「AX 가이드북」을 바탕으로, AI보다 먼저 봐야 할 것과 가이드북에 담은 내용을 소개합니다.",
+      "date_published": "2026-12-04T17:30:18+09:00",
+      "repr_date_published": "2026.12.04.",
+      "featured": 0,
+      "view_count": 2164,
+      "read_time": 5,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4076/img-04.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4071,
+      "title": "AI 광고를 만들면서 직접 체험한 것들",
+      "author": {
+        "id": 316,
+        "name": "송지하",
+        "author_url_identifier": "optislab",
+        "tagline": "AI SEO리드 플랫폼 옵티스랩 대표",
+        "image_url": "https://cdn.wishket.com/news_profiles/386079_20260506_eead4f0520dd8f81.jpg"
+      },
+      "description": "브랜드 IP 영상 하나를 27초 분량으로 혼자 만들었습니다. 기획부터 캐릭터 설계, 영상 생성, 편집, 저작권 등록까지 직접 부딪힌 다섯 가지 제약과, 그 제약이 결과물의 형태를 어떻게 결정했는지 정리했습니다. 캐릭터가 컷마다 바뀌고 한글 이름이 깨지고 단순한 심볼이 재해석되는 문제를, 로봇 캐릭터와 짧은 영문 이름, 직접 합성한 심볼로 풀어낸 과정이죠. 제작비는 약 4만 원, 그 끝에 남은 건 영상 한 편이 아니라 등록된 저작물 하나와 캐릭터 다섯이었습니다.",
+      "date_published": "2026-12-04T16:00:17+09:00",
+      "repr_date_published": "2026.12.04.",
+      "featured": 0,
+      "view_count": 620,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4071/img-01.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4070,
+      "title": "세컨드브레인 5개월 운용기: 잘 쌓일수록 방향을 잃다",
+      "author": {
+        "id": 180,
+        "name": "개발자H",
+        "author_url_identifier": "developerh4807",
+        "tagline": "8년차 현업 스타트업 개발자입니다.",
+        "image_url": "https://cdn.wishket.com/profiles/258927_20230921_698b81741a1d7ef7.jpg"
+      },
+      "description": "클로드 코드(Claude Code)로 굴리던 세컨드브레인의 기록을 한꺼번에 들여다보니, 한 달 동안 SNS에 올린 글은 43편인데 같은 기간 강의 판매는 제자리였습니다. 쌓는 시스템이 잘 돌아갈수록 일이 되고 있다는 착각에 빠지기 쉬웠고, 그동안 쌓은 것을 강의나 프로덕트로 만들어 내놓고 사 달라고 말하는 일은 계속 미뤄졌습니다. 글 70개 중 7개만 다음 단계로 이어졌던 지점부터, 할 일마다 결제까지 얼마나 가까운지로 순서를 다시 세운 방법까지 다섯 달의 기록을 따라 정리했습니다.",
+      "date_published": "2026-12-04T14:00:17+09:00",
+      "repr_date_published": "2026.12.04.",
+      "featured": 0,
+      "view_count": 2321,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "비즈니스",
+          "flag": "business",
+          "order": 6,
+          "og_title": "IT 비즈니스 이야기들 | 요즘IT",
+          "og_description": "비즈니스를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_business.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4070/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4074,
+      "title": "AI 덕분에 독자들이 너무 부지런해지자, 도널드 커누스가 내린 결정",
+      "author": {
+        "id": 307,
+        "name": "요즘 프로덕트 메이커",
+        "author_url_identifier": "FinalCatti",
+        "tagline": "프로덕트 메이커들의 영감이 될 콘텐츠",
+        "image_url": "https://cdn.wishket.com/news_profiles/325770_20260121_44cd5935b35e908a.jpg"
+      },
+      "description": "AI 덕분에 독자들이 너무 부지런해지자, 도널드 커누스는 어떤 결정을 내렸을까요? 50년 넘게 오류 제보를 받아온 커누스가 AI로 쏟아지는 중복 제보 때문에 접수를 멈춘 이야기와 한 학술지의 주간 투고가 112편까지 늘어난 사연, 말로 설명하며 녹화하면 AI 에이전트도 함께 보는 화면 녹화기 Clipy, 그림을 이미지 모델 대신 코드로 그리게 하라는 사이먼 윌리슨의 제안까지. 이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다.",
+      "date_published": "2026-12-04T09:00:17+09:00",
+      "repr_date_published": "2026.12.04.",
+      "featured": 0,
+      "view_count": 1996,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "프로덕트",
+          "flag": "product",
+          "order": 7,
+          "og_title": "IT 프로덕트 이야기들 | 요즘IT",
+          "og_description": "프로덕트를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_product.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4074/02b-knuth-chm2011.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4069,
+      "title": "1인 사업자 AI 구독 66달러를 36달러로 줄인 기준",
+      "author": {
+        "id": 144,
+        "name": "큰그림기획",
+        "author_url_identifier": "solar0207",
+        "tagline": "10년차 PM 및 노피랩스 대표",
+        "image_url": "https://cdn.wishket.com/news_profiles/215818_20230718_56b361199a49184e.png"
+      },
+      "description": "회사를 나왔는데, 직원은 기획자인 저 한 명입니다. 혼자 일해 보니 구독료도, 한도가 차서 대기하는 시간도, 도구를 잘못 골라 다시 손보는 시간도 전부 제 몫이었습니다. 그래서 안티그래비티, 커서, 클로드 코드, 피그마, ChatGPT 다섯 가지를 6개월간 써 보며 남은 기준 세 가지와, 네 개였던 구독을 두 개로 줄여 월 66달러에서 36달러로 낮춘 과정을 정리했습니다. 도구를 고르는 기준은 성능이 아니라 무엇을 맡길 것인가입니다.",
+      "date_published": "2026-12-03T16:00:17+09:00",
+      "repr_date_published": "2026.12.03.",
+      "featured": 0,
+      "view_count": 6121,
+      "read_time": 11,
+      "is_popular_news": true,
+      "category": [
+        {
+          "name": "기획",
+          "flag": "plan",
+          "order": 4,
+          "og_title": "IT 기획 이야기들 | 요즘IT",
+          "og_description": "기획을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_plan.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4069/img-01.jpg",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4072,
+      "title": "앤트로픽·AWS·OpenAI는 FDE에게 무엇을 가르치나",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "앤트로픽·AWS·OpenAI가 고객 현장에서 AI를 실제로 돌아가게 만드는 FDE를 길러 내는 데 큰돈을 쓰고 있습니다. 그런데 교육 목차를 펼쳐 보면 분량 대부분이 도구 사용법이고, 앤트로픽은 FDE 전용 강의에 '기술적인 배포는 쉬운 쪽'이라고 적었습니다. 도구가 기본이라면, 그 위에 무엇을 더 가르칠까요? 세 과정을 나란히 놓으면 무엇을 만들지 고르고, 고객 데이터에 붙이고, 효과를 증명하고, 고객 조직에 넘겨주는 네 가지 일이 보입니다. FDE를 준비하는 사람이 혼자 해 볼 수 있는 방법과, 보안 심사가 앞에 놓이는 국내 FDE와의 차이도 정리했습니다.",
+      "date_published": "2026-12-03T14:00:17+09:00",
+      "repr_date_published": "2026.12.03.",
+      "featured": 0,
+      "view_count": 4243,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4072/A-19_%EC%8D%B8%EB%84%A4%EC%9D%BC-tnwjd.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4068,
+      "title": "업무 2주를 15분 단위로 쟀더니 AI 지분은 3.4%였다",
+      "author": {
+        "id": 326,
+        "name": "아이엠조차장",
+        "author_url_identifier": "seperosjhg",
+        "tagline": "AI로 일하는 공공IT 사업관리자",
+        "image_url": "https://cdn.wishket.com/news_profiles/393311_20260709_95c53fca3579bda3.jpg"
+      },
+      "description": "나는 공공 IT 분야에서 15년을 일했고, 코딩은 배운 적이 없다. 그런 내가 9일간 업무 시간을 15분 단위로 적으며 “AI가 가져간 시간은 60% 이상”이라 미리 써 두었는데, 2주 뒤 기록표의 AI 칸은 3.4%였다. 기록표를 다시 들여다보니 이 표로는 셀 수 없는 시간이 있었다. 1시간 걸리던 일을 넉 달 동안 만든 도구가 5분으로 줄여 놓으면, 그 일은 15분 기록표에서 거의 사라져 버리는 것이다. 기록표에 찍힌 숫자와, 도구가 이미 지워 버려 찍히지 않은 시간을 함께 짚어본다.",
+      "date_published": "2026-12-03T09:00:17+09:00",
+      "repr_date_published": "2026.12.03.",
+      "featured": 0,
+      "view_count": 1605,
+      "read_time": 12,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4068/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4056,
+      "title": "한국에서 AI 에이전트를 돌리려면 먼저 넘어야 하는 산 네 개",
+      "author": {
+        "id": 335,
+        "name": "새벽세시",
+        "author_url_identifier": "3amdesk",
+        "tagline": "AI에게 회사 운영을 맡깁니다",
+        "image_url": null
+      },
+      "description": "한국의 작은 회사가 매일 하는 일은 공인인증서, 카카오톡, 은행 보안 화면, 한글 파일 위에서 돌아갑니다. 해외 에이전트 입문 강의에는 잘 나오지 않는 장면이죠. 식품을 수입하고 유통하는 작은 회사를 운영하며 회사 사무를 AI 에이전트에 하나씩 넘기는 동안, 틀리면 되돌리기 어려운 산을 네 번 넘었습니다. 계정은 잠기고 메시지와 서류는 이미 나간 뒤였죠. 한 번만 시도하고, 대상이 맞는지 확인되기 전에는 값을 넣지 않고, 보이는 창에서 하며, 돈과 글을 보내는 일은 사람이 승인 버튼을 눌러야 나가게 막는 원칙 네 가지를 정리했습니다.",
+      "date_published": "2026-12-02T14:00:17+09:00",
+      "repr_date_published": "2026.12.02.",
+      "featured": 0,
+      "view_count": 1355,
+      "read_time": 11,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4056/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4059,
+      "title": "웹 개발자가 AI 에이전트와 처음 만든 VR 게임, 어디서 막혔나",
+      "author": {
+        "id": 339,
+        "name": "스눕",
+        "author_url_identifier": "ddrrpg",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/207676_20261009_0123a26089e96ae2.png"
+      },
+      "description": "6년 차 웹 프론트엔드 개발자가 AI 에이전트와 함께 처음 VR 게임을 만들며 품은 질문은 하나였습니다. '지난 6년 동안 내가 쌓아 온 건 뭐였을까?' 그 답을 찾으러 2026 AI·가상융합(XR) 경진대회에 뛰어들었고, '웹 프로토타입을 Unity로 옮겨 줘'라는 한 문장이 프로젝트 구조를 통째로 흔들었습니다. 겪어 보니 에이전트의 실력이 갑자기 늘어난 게 아니라 질문이 달라진 거였고, Meshy·Blender로 에셋을 다듬고 헤드셋을 쓴 채 밸런스를 맞추는 과정까지 이어졌습니다.",
+      "date_published": "2026-12-02T09:00:17+09:00",
+      "repr_date_published": "2026.12.02.",
+      "featured": 0,
+      "view_count": 2271,
+      "read_time": 11,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4059/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4061,
+      "title": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
+      "author": {
+        "id": 332,
+        "name": "네네군",
+        "author_url_identifier": "studio2000",
+        "tagline": "AI를 필드에 녹이려 노력하는 기획자",
+        "image_url": "https://cdn.wishket.com/news_profiles/226175_20260912_28a6d75d70fa0e17.png"
+      },
+      "description": "연동 포인트가 많아질수록 '비개발자인 저에게는 작업 난이도가 상승'하는 셈이라, 디자인과 테스트까지 감안하면 솔직히 쉽지 않은 과정이었습니다. 다만 돌이켜 보면, 이 어려운 과정들이 이제는 많이 쉬워졌다고 할 수 있을 만큼 AI 성능이 높아졌는데요. 예전엔 사용자가 직접 발급해야 했던 Secret Key를 지금은 브라우저 연동으로 클로드 코드가 직접 처리하고, 에이전트가 필요한지도 스스로 판단해 호출합니다. 이해 안 되는 부분은 HTML 대신 아티팩트로 바로 확인하고요. 지금 시작한다면 Pro 요금제로도 충분합니다.",
+      "date_published": "2026-12-01T14:00:17+09:00",
+      "repr_date_published": "2026.12.01.",
+      "featured": 0,
+      "view_count": 4456,
+      "read_time": 9,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "개발",
+          "flag": "develop",
+          "order": 1,
+          "og_title": "IT 개발 이야기들 | 요즘IT",
+          "og_description": "개발을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_develop.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4061/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4060,
+      "title": "한글(hwpx) 주간보고, 템플릿 복사해 값 18곳만 바꾸는 도구 만든 결과",
+      "author": {
+        "id": 326,
+        "name": "아이엠조차장",
+        "author_url_identifier": "seperosjhg",
+        "tagline": "AI로 일하는 공공IT 사업관리자",
+        "image_url": "https://cdn.wishket.com/news_profiles/393311_20260709_95c53fca3579bda3.jpg"
+      },
+      "description": "8월부터 본사가 주간보고 양식을 한글 문서로 바꿨다. 매주 돌아오는 문서 작업이 통째로 달라진 것인데, hwpx 파일은 압축을 풀면 XML 문서 묶음이라는 걸 알고 나니 길이 보였다. 본사 템플릿을 통째로 복사한 뒤 값이 들어갈 자리 열여덟 곳만 바꾸는 방식을 택했고, 표 안에서 자동 번호가 셀을 넘어 이어질 뻔한 함정도 파일 안에서 찾아냈다. 그렇게 다섯 주를 돌려보니 서식에 담는 시간이 40분에서 10분 안팎으로 줄었다.",
+      "date_published": "2026-12-01T09:00:17+09:00",
+      "repr_date_published": "2026.12.01.",
+      "featured": 0,
+      "view_count": 887,
+      "read_time": 10,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "기획",
+          "flag": "plan",
+          "order": 4,
+          "og_title": "IT 기획 이야기들 | 요즘IT",
+          "og_description": "기획을 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_plan.png"
+        },
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4060/img-01.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4064,
+      "title": "전방 배치 PM? 전방 배치 마케터? FDE의 진화 ",
+      "author": {
+        "id": 73,
+        "name": "요즘IT",
+        "author_url_identifier": "yozm_it",
+        "tagline": "작가",
+        "image_url": "https://cdn.wishket.com/news_profiles/278363_20240116_5c2efa336003f792.png"
+      },
+      "description": "FDE(Forward Deployed Engineer)는 원래 고객 현장에 들어가는 엔지니어를 가리키는 말이었습니다. 그런데 2026년 들어 마케터, 프로덕트 매니저, 데이터 과학자도 '전방 배치'라는 이름을 달고 고객사에 들어가기 시작했습니다. 엔지니어가 AI를 만들어 붙이는 동안, 이들은 무엇을 바꿀지 정하고, 성공의 기준을 증명하고, 현장에서 배운 것을 남깁니다. 팔란티어, Jasper 등 국내외 기업의 채용 공고와 회사 발표를 바탕으로, 비엔지니어가 전방에서 하는 일과 직무별로 준비할 것을 정리했습니다.",
+      "date_published": "2026-11-30T14:00:17+09:00",
+      "repr_date_published": "2026.11.30.",
+      "featured": 0,
+      "view_count": 2123,
+      "read_time": 13,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4064/A-13_%EC%8D%B8%EB%84%A4%EC%9D%BC.png",
+      "is_news_scrapped": false
+    },
+    {
+      "id": 4062,
+      "title": "3일 만에 만든 리센느 팬사이트, 회원 5,000명이 넘었습니다",
+      "author": {
+        "id": 303,
+        "name": "불혹의바이브코딩",
+        "author_url_identifier": "40vibecoding",
+        "tagline": "바이브 코딩으로 외주개발",
+        "image_url": "https://cdn.wishket.com/news_profiles/363319_20251021_8e2a75ed0492f5b2.jpg"
+      },
+      "description": "혹시 리센느(RESCENE) 아시나요? 재밌어서 챙겨 보던 리센느 영상에서 시작해 3일 만에 팬사이트를 만들고 넉 달 가까이 운영한 이야기입니다. 개인 프로젝트를 시작하면 기능 목록부터 길게 적기 쉬운데, 네 개만 적고 나머지는 AI 에이전트와 채워 갔습니다. 소개 영상을 올린 날 하루 500명이 가입했고, 둘째 영상이 올라간 밤에는 동시 접속 200명에 서버가 멈췄습니다. 서버가 터진다는 말을 실제로 겪은 그날의 소동부터, 회원 5,426명과 기능 다섯 개에서 열다섯 개로 늘어난 넉 달의 기록까지 정리했습니다.",
+      "date_published": "2026-11-30T09:00:17+09:00",
+      "repr_date_published": "2026.11.30.",
+      "featured": 0,
+      "view_count": 4133,
+      "read_time": 9,
+      "is_popular_news": false,
+      "category": [
+        {
+          "name": "AI",
+          "flag": "ai",
+          "order": 2,
+          "og_title": "IT와 AI 이야기들 | 요즘IT",
+          "og_description": "AI를 위한 모든 IT 콘텐츠를 확인해 보세요.",
+          "og_image": "/media/news/category/ogimage_ai.png"
+        }
+      ],
+      "thumbnail_image": "/media/news/4062/img-01.png",
+      "is_news_scrapped": false
+    }
   ]
 }

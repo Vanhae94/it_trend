@@ -5,6 +5,8 @@ rollup.py — 전 주차 정량 롤업 (_data/index.json 재생성)
 
 모든 _data/weeks/*.json을 읽어 결정론적으로 집계한다. 차트·'최근 동향' 추론·연속 등장 계산의 근거.
 category_timeseries/keyword_freq는 selected 기사 기준, article_weeks(streak)는 pool 전체 기준.
+fill_articles(인기 목록 밖 보충 글)는 고른 것만 카드로 세고, 인기 풀 통계(article_weeks·AI 비중)에는 넣지 않는다.
+by_year는 연도별 묶음이다(월 폴더의 연도 기준 — 마스터 인덱스의 연도 탭이 쓴다).
 매주 실행하며 항상 전체 재생성(멱등).
 
 사용: py rollup.py --root "C:\\...\\요즘IT"
@@ -107,6 +109,7 @@ def main():
     view_timeseries = {}       # week -> selected view_count 합
     ai_share_timeseries = {}   # week -> pool_ai_share
     per_week = {}
+    by_year = {}               # "2026" -> 연도별 집계
     total_selected = 0
 
     for w in weeks:
@@ -114,12 +117,15 @@ def main():
         articles = w.get("articles") or []
         wk_tag_count = {}
         wk_views = 0
+        year = (w.get("month_folder") or wid)[:4]
+        yr = by_year.setdefault(year, {"weeks": [], "selected": 0, "total_views": 0, "articles": set(), "tags": {}})
+        yr["weeks"].append(wid)
         for a in articles:
+            if a.get("id"):
+                article_weeks.setdefault(a["id"], []).append(wid)  # pool 전체
+        cards = [a for a in articles + (w.get("fill_articles") or []) if is_selected(a)]
+        for a in cards:
             aid = a.get("id")
-            if aid:
-                article_weeks.setdefault(aid, []).append(wid)  # pool 전체
-            if not is_selected(a):
-                continue
             if aid:
                 analyzed_weeks.setdefault(aid, []).append(wid)
             total_selected += 1
@@ -127,7 +133,11 @@ def main():
             cat = primary_category(a)
             category_timeseries.setdefault(cat, {})
             category_timeseries[cat][wid] = category_timeseries[cat].get(wid, 0) + 1
+            yr["articles"].add(aid)
             for t in article_tags(a, alias_map):
+                yt = yr["tags"].setdefault(t, {"count": 0, "articles": set()})
+                yt["count"] += 1
+                yt["articles"].add(aid)
                 rec = keyword_freq.setdefault(t, {"weeks": set(), "count": 0, "first_seen": wid, "articles": set()})
                 rec["count"] += 1
                 rec["weeks"].add(wid)
@@ -137,6 +147,8 @@ def main():
                     rec["first_seen"] = wid
                 wk_tag_count[t] = wk_tag_count.get(t, 0) + 1
 
+        yr["selected"] += len(cards)
+        yr["total_views"] += wk_views
         view_timeseries[wid] = wk_views
         ai_share_timeseries[wid] = (w.get("pool_stats") or {}).get("pool_ai_share", 0)
         top_tags = sorted(wk_tag_count.items(), key=lambda kv: (-kv[1], kv[0]))[:5]
@@ -144,7 +156,8 @@ def main():
         per_week[wid] = {
             "month_folder": w.get("month_folder"),
             "date_range_ko": w.get("date_range_ko"),
-            "selected_count": sum(1 for a in articles if is_selected(a)),
+            "selected_count": len(cards),
+            "fill_count": sum(1 for a in cards if a.get("track") == "fill"),
             "pool_ai_share": (w.get("pool_stats") or {}).get("pool_ai_share", 0),
             "total_views": wk_views,
             "top_tags": [t for t, _ in top_tags],
@@ -169,6 +182,11 @@ def main():
         "view_timeseries": view_timeseries,
         "ai_share_timeseries": ai_share_timeseries,
         "per_week": per_week,
+        "by_year": {y: {"weeks": r["weeks"], "selected": r["selected"], "unique_articles": len(r["articles"]),
+                        "total_views": r["total_views"],
+                        "keyword_freq": {t: {"count": v["count"], "unique_articles": len(v["articles"])}
+                                         for t, v in r["tags"].items()}}
+                    for y, r in by_year.items()},
         "totals": {"selected": total_selected, "weeks": len(weeks)},
     }
 
