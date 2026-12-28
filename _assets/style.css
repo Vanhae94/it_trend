@@ -169,8 +169,10 @@ a { color: inherit; }
   position: relative;
   z-index: 2;
   display: flex;
+  flex-wrap: wrap;               /* 360px 미만에선 메뉴가 둘째 줄로 */
   justify-content: space-between;
   align-items: center;
+  gap: .5rem 1rem;
   max-width: var(--maxw);
   margin: 0 auto;
   padding: 1.3rem 1.4rem .2rem;
@@ -185,6 +187,7 @@ a { color: inherit; }
   font-size: 1.1rem;
   letter-spacing: -.01em;
   color: var(--text);
+  white-space: nowrap;
 }
 .brand .dot {
   width: 9px; height: 9px; border-radius: 50%;
@@ -199,13 +202,15 @@ a { color: inherit; }
   text-transform: uppercase;
   color: var(--text-faint);
 }
-.topnav { display: flex; align-items: center; gap: .6rem; }
+@media (max-width: 520px) { .brand small { display: none; } }   /* 폰에선 태그라인 생략 */
+.topnav { display: flex; align-items: center; gap: .6rem; margin-left: auto; }
 .topnav a {
   text-decoration: none;
   font-size: var(--fs-sm);
   color: var(--text-dim);
   padding: .35rem .6rem;
   border-radius: 8px;
+  white-space: nowrap;
   transition: color .15s, background .15s;
 }
 .topnav a:hover { color: var(--text); background: var(--surface); }
@@ -225,7 +230,7 @@ a { color: inherit; }
 /* ============================================================
    4. 히어로
    ============================================================ */
-.hero { padding: 2.2rem 0 1rem; }
+.hero { padding-top: 2.2rem; padding-bottom: 1rem; } /* 좌우 여백은 .wrap(1.4rem)을 따른다 */
 .eyebrow {
   font-family: var(--font-mono);
   font-size: var(--fs-xs);
